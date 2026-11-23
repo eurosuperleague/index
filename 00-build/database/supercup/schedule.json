@@ -454,29 +454,35 @@
                     "date": "11/1/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Chelsea @ Aston Villa",
-                            "awayTeam": "roster14",
-                            "awayTeamName": "Chelsea",
-                            "awayRosterUrl": "./rosters/roster14.htm",
-                            "awayRosterFile": "roster14.htm",
+                            "status": "completed",
+                            "matchupText": "@Aston Villa 119, Chelsea 107",
+                            "boxscoreUrl": "./boxes/box15-1.htm",
+                            "boxscoreFile": "box15-1.htm",
                             "homeTeam": "roster8",
                             "homeTeamName": "Aston Villa",
-                            "homeRosterUrl": "./rosters/roster8.htm",
-                            "homeRosterFile": "roster8.htm",
+                            "homeScore": 119,
+                            "awayTeam": "roster14",
+                            "awayTeamName": "Chelsea",
+                            "awayScore": 107,
+                            "winner": "roster8",
+                            "winnerName": "Aston Villa",
+                            "margin": 12,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Inter Milan @ Ajax",
-                            "awayTeam": "roster18",
-                            "awayTeamName": "Inter Milan",
-                            "awayRosterUrl": "./rosters/roster18.htm",
-                            "awayRosterFile": "roster18.htm",
+                            "status": "completed",
+                            "matchupText": "@Ajax 136, Inter Milan 114",
+                            "boxscoreUrl": "./boxes/box15-2.htm",
+                            "boxscoreFile": "box15-2.htm",
                             "homeTeam": "roster7",
                             "homeTeamName": "Ajax",
-                            "homeRosterUrl": "./rosters/roster7.htm",
-                            "homeRosterFile": "roster7.htm",
+                            "homeScore": 136,
+                            "awayTeam": "roster18",
+                            "awayTeamName": "Inter Milan",
+                            "awayScore": 114,
+                            "winner": "roster7",
+                            "winnerName": "Ajax",
+                            "margin": 22,
                             "rowClass": "row2"
                         }
                     ]
@@ -485,29 +491,35 @@
                     "date": "11/4/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Tottenham Hotspur @ AC Milan",
-                            "awayTeam": "roster27",
-                            "awayTeamName": "Tottenham Hotspur",
-                            "awayRosterUrl": "./rosters/roster27.htm",
-                            "awayRosterFile": "roster27.htm",
+                            "status": "completed",
+                            "matchupText": "Tottenham Hotspur 131, @AC Milan 120",
+                            "boxscoreUrl": "./boxes/box18-1.htm",
+                            "boxscoreFile": "box18-1.htm",
                             "homeTeam": "roster5",
                             "homeTeamName": "AC Milan",
-                            "homeRosterUrl": "./rosters/roster5.htm",
-                            "homeRosterFile": "roster5.htm",
+                            "homeScore": 120,
+                            "awayTeam": "roster27",
+                            "awayTeamName": "Tottenham Hotspur",
+                            "awayScore": 131,
+                            "winner": "roster27",
+                            "winnerName": "Tottenham Hotspur",
+                            "margin": 11,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "AC Sparta Praha @ AFC Richmond",
-                            "awayTeam": "roster25",
-                            "awayTeamName": "AC Sparta Praha",
-                            "awayRosterUrl": "./rosters/roster25.htm",
-                            "awayRosterFile": "roster25.htm",
+                            "status": "completed",
+                            "matchupText": "AC Sparta Praha 116, @AFC Richmond 106",
+                            "boxscoreUrl": "./boxes/box18-2.htm",
+                            "boxscoreFile": "box18-2.htm",
                             "homeTeam": "roster6",
                             "homeTeamName": "AFC Richmond",
-                            "homeRosterUrl": "./rosters/roster6.htm",
-                            "homeRosterFile": "roster6.htm",
+                            "homeScore": 106,
+                            "awayTeam": "roster25",
+                            "awayTeamName": "AC Sparta Praha",
+                            "awayScore": 116,
+                            "winner": "roster25",
+                            "winnerName": "AC Sparta Praha",
+                            "margin": 10,
                             "rowClass": "row2"
                         }
                     ]
@@ -516,16 +528,19 @@
                     "date": "11/5/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Manchester City @ FL Fart",
-                            "awayTeam": "roster16",
-                            "awayTeamName": "Manchester City",
-                            "awayRosterUrl": "./rosters/roster16.htm",
-                            "awayRosterFile": "roster16.htm",
+                            "status": "completed",
+                            "matchupText": "@FL Fart 125, Manchester City 122",
+                            "boxscoreUrl": "./boxes/box19-1.htm",
+                            "boxscoreFile": "box19-1.htm",
                             "homeTeam": "roster17",
                             "homeTeamName": "FL Fart",
-                            "homeRosterUrl": "./rosters/roster17.htm",
-                            "homeRosterFile": "roster17.htm",
+                            "homeScore": 125,
+                            "awayTeam": "roster16",
+                            "awayTeamName": "Manchester City",
+                            "awayScore": 122,
+                            "winner": "roster17",
+                            "winnerName": "FL Fart",
+                            "margin": 3,
                             "rowClass": "row1"
                         }
                     ]
@@ -534,16 +549,19 @@
                     "date": "11/8/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Manchester United @ Atletico Madrid",
-                            "awayTeam": "roster20",
-                            "awayTeamName": "Manchester United",
-                            "awayRosterUrl": "./rosters/roster20.htm",
-                            "awayRosterFile": "roster20.htm",
+                            "status": "completed",
+                            "matchupText": "@Atletico Madrid 122, Manchester United 106",
+                            "boxscoreUrl": "./boxes/box22-1.htm",
+                            "boxscoreFile": "box22-1.htm",
                             "homeTeam": "roster9",
                             "homeTeamName": "Atletico Madrid",
-                            "homeRosterUrl": "./rosters/roster9.htm",
-                            "homeRosterFile": "roster9.htm",
+                            "homeScore": 122,
+                            "awayTeam": "roster20",
+                            "awayTeamName": "Manchester United",
+                            "awayScore": 106,
+                            "winner": "roster9",
+                            "winnerName": "Atletico Madrid",
+                            "margin": 16,
                             "rowClass": "row1"
                         }
                     ]
@@ -552,29 +570,35 @@
                     "date": "11/11/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Juventus @ Tottenham Hotspur",
-                            "awayTeam": "roster19",
-                            "awayTeamName": "Juventus",
-                            "awayRosterUrl": "./rosters/roster19.htm",
-                            "awayRosterFile": "roster19.htm",
+                            "status": "completed",
+                            "matchupText": "@Tottenham Hotspur 139, Juventus 131",
+                            "boxscoreUrl": "./boxes/box25-1.htm",
+                            "boxscoreFile": "box25-1.htm",
                             "homeTeam": "roster27",
                             "homeTeamName": "Tottenham Hotspur",
-                            "homeRosterUrl": "./rosters/roster27.htm",
-                            "homeRosterFile": "roster27.htm",
+                            "homeScore": 139,
+                            "awayTeam": "roster19",
+                            "awayTeamName": "Juventus",
+                            "awayScore": 131,
+                            "winner": "roster27",
+                            "winnerName": "Tottenham Hotspur",
+                            "margin": 8,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Marseille @ Real Madrid",
-                            "awayTeam": "roster21",
-                            "awayTeamName": "Marseille",
-                            "awayRosterUrl": "./rosters/roster21.htm",
-                            "awayRosterFile": "roster21.htm",
+                            "status": "completed",
+                            "matchupText": "@Real Madrid 125, Marseille 91",
+                            "boxscoreUrl": "./boxes/box25-2.htm",
+                            "boxscoreFile": "box25-2.htm",
                             "homeTeam": "roster24",
                             "homeTeamName": "Real Madrid",
-                            "homeRosterUrl": "./rosters/roster24.htm",
-                            "homeRosterFile": "roster24.htm",
+                            "homeScore": 125,
+                            "awayTeam": "roster21",
+                            "awayTeamName": "Marseille",
+                            "awayScore": 91,
+                            "winner": "roster24",
+                            "winnerName": "Real Madrid",
+                            "margin": 34,
                             "rowClass": "row2"
                         }
                     ]
@@ -583,16 +607,19 @@
                     "date": "11/12/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "AFC Richmond @ Monaco",
-                            "awayTeam": "roster6",
-                            "awayTeamName": "AFC Richmond",
-                            "awayRosterUrl": "./rosters/roster6.htm",
-                            "awayRosterFile": "roster6.htm",
+                            "status": "completed",
+                            "matchupText": "AFC Richmond 121, @Monaco 113",
+                            "boxscoreUrl": "./boxes/box26-1.htm",
+                            "boxscoreFile": "box26-1.htm",
                             "homeTeam": "roster22",
                             "homeTeamName": "Monaco",
-                            "homeRosterUrl": "./rosters/roster22.htm",
-                            "homeRosterFile": "roster22.htm",
+                            "homeScore": 113,
+                            "awayTeam": "roster6",
+                            "awayTeamName": "AFC Richmond",
+                            "awayScore": 121,
+                            "winner": "roster6",
+                            "winnerName": "AFC Richmond",
+                            "margin": 8,
                             "rowClass": "row1"
                         }
                     ]
@@ -601,16 +628,19 @@
                     "date": "11/18/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Brighton @ AC Milan",
-                            "awayTeam": "roster13",
-                            "awayTeamName": "Brighton",
-                            "awayRosterUrl": "./rosters/roster13.htm",
-                            "awayRosterFile": "roster13.htm",
+                            "status": "completed",
+                            "matchupText": "@AC Milan 137, Brighton 135",
+                            "boxscoreUrl": "./boxes/box32-1.htm",
+                            "boxscoreFile": "box32-1.htm",
                             "homeTeam": "roster5",
                             "homeTeamName": "AC Milan",
-                            "homeRosterUrl": "./rosters/roster5.htm",
-                            "homeRosterFile": "roster5.htm",
+                            "homeScore": 137,
+                            "awayTeam": "roster13",
+                            "awayTeamName": "Brighton",
+                            "awayScore": 135,
+                            "winner": "roster5",
+                            "winnerName": "AC Milan",
+                            "margin": 2,
                             "rowClass": "row1"
                         }
                     ]
@@ -619,29 +649,35 @@
                     "date": "11/19/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Juventus @ Marseille",
-                            "awayTeam": "roster19",
-                            "awayTeamName": "Juventus",
-                            "awayRosterUrl": "./rosters/roster19.htm",
-                            "awayRosterFile": "roster19.htm",
+                            "status": "completed",
+                            "matchupText": "@Marseille 109, Juventus 107",
+                            "boxscoreUrl": "./boxes/box33-1.htm",
+                            "boxscoreFile": "box33-1.htm",
                             "homeTeam": "roster21",
                             "homeTeamName": "Marseille",
-                            "homeRosterUrl": "./rosters/roster21.htm",
-                            "homeRosterFile": "roster21.htm",
+                            "homeScore": 109,
+                            "awayTeam": "roster19",
+                            "awayTeamName": "Juventus",
+                            "awayScore": 107,
+                            "winner": "roster21",
+                            "winnerName": "Marseille",
+                            "margin": 2,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Atletico Madrid @ AFC Richmond",
-                            "awayTeam": "roster9",
-                            "awayTeamName": "Atletico Madrid",
-                            "awayRosterUrl": "./rosters/roster9.htm",
-                            "awayRosterFile": "roster9.htm",
+                            "status": "completed",
+                            "matchupText": "@AFC Richmond 142, Atletico Madrid 137",
+                            "boxscoreUrl": "./boxes/box33-2.htm",
+                            "boxscoreFile": "box33-2.htm",
                             "homeTeam": "roster6",
                             "homeTeamName": "AFC Richmond",
-                            "homeRosterUrl": "./rosters/roster6.htm",
-                            "homeRosterFile": "roster6.htm",
+                            "homeScore": 142,
+                            "awayTeam": "roster9",
+                            "awayTeamName": "Atletico Madrid",
+                            "awayScore": 137,
+                            "winner": "roster6",
+                            "winnerName": "AFC Richmond",
+                            "margin": 5,
                             "rowClass": "row2"
                         }
                     ]
@@ -650,16 +686,19 @@
                     "date": "11/22/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Paris Saint-Germain @ Manchester United",
-                            "awayTeam": "roster23",
-                            "awayTeamName": "Paris Saint-Germain",
-                            "awayRosterUrl": "./rosters/roster23.htm",
-                            "awayRosterFile": "roster23.htm",
+                            "status": "completed",
+                            "matchupText": "Paris Saint-Germain 124, @Manchester United 113",
+                            "boxscoreUrl": "./boxes/box36-1.htm",
+                            "boxscoreFile": "box36-1.htm",
                             "homeTeam": "roster20",
                             "homeTeamName": "Manchester United",
-                            "homeRosterUrl": "./rosters/roster20.htm",
-                            "homeRosterFile": "roster20.htm",
+                            "homeScore": 113,
+                            "awayTeam": "roster23",
+                            "awayTeamName": "Paris Saint-Germain",
+                            "awayScore": 124,
+                            "winner": "roster23",
+                            "winnerName": "Paris Saint-Germain",
+                            "margin": 11,
                             "rowClass": "row1"
                         }
                     ]
@@ -668,16 +707,19 @@
                     "date": "11/23/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "AC Sparta Praha @ Brighton",
-                            "awayTeam": "roster25",
-                            "awayTeamName": "AC Sparta Praha",
-                            "awayRosterUrl": "./rosters/roster25.htm",
-                            "awayRosterFile": "roster25.htm",
+                            "status": "completed",
+                            "matchupText": "@Brighton 116, AC Sparta Praha 84",
+                            "boxscoreUrl": "./boxes/box37-1.htm",
+                            "boxscoreFile": "box37-1.htm",
                             "homeTeam": "roster13",
                             "homeTeamName": "Brighton",
-                            "homeRosterUrl": "./rosters/roster13.htm",
-                            "homeRosterFile": "roster13.htm",
+                            "homeScore": 116,
+                            "awayTeam": "roster25",
+                            "awayTeamName": "AC Sparta Praha",
+                            "awayScore": 84,
+                            "winner": "roster13",
+                            "winnerName": "Brighton",
+                            "margin": 32,
                             "rowClass": "row1"
                         }
                     ]
@@ -686,16 +728,19 @@
                     "date": "11/24/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Tottenham Hotspur @ Aston Villa",
-                            "awayTeam": "roster27",
-                            "awayTeamName": "Tottenham Hotspur",
-                            "awayRosterUrl": "./rosters/roster27.htm",
-                            "awayRosterFile": "roster27.htm",
+                            "status": "completed",
+                            "matchupText": "Tottenham Hotspur 109, @Aston Villa 106",
+                            "boxscoreUrl": "./boxes/box38-1.htm",
+                            "boxscoreFile": "box38-1.htm",
                             "homeTeam": "roster8",
                             "homeTeamName": "Aston Villa",
-                            "homeRosterUrl": "./rosters/roster8.htm",
-                            "homeRosterFile": "roster8.htm",
+                            "homeScore": 106,
+                            "awayTeam": "roster27",
+                            "awayTeamName": "Tottenham Hotspur",
+                            "awayScore": 109,
+                            "winner": "roster27",
+                            "winnerName": "Tottenham Hotspur",
+                            "margin": 3,
                             "rowClass": "row1"
                         }
                     ]
@@ -704,16 +749,19 @@
                     "date": "11/26/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Ajax @ Paris Saint-Germain",
-                            "awayTeam": "roster7",
-                            "awayTeamName": "Ajax",
-                            "awayRosterUrl": "./rosters/roster7.htm",
-                            "awayRosterFile": "roster7.htm",
+                            "status": "completed",
+                            "matchupText": "@Paris Saint-Germain 142, Ajax 134",
+                            "boxscoreUrl": "./boxes/box40-1.htm",
+                            "boxscoreFile": "box40-1.htm",
                             "homeTeam": "roster23",
                             "homeTeamName": "Paris Saint-Germain",
-                            "homeRosterUrl": "./rosters/roster23.htm",
-                            "homeRosterFile": "roster23.htm",
+                            "homeScore": 142,
+                            "awayTeam": "roster7",
+                            "awayTeamName": "Ajax",
+                            "awayScore": 134,
+                            "winner": "roster23",
+                            "winnerName": "Paris Saint-Germain",
+                            "margin": 8,
                             "rowClass": "row1"
                         }
                     ]
@@ -722,16 +770,19 @@
                     "date": "11/27/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Brighton @ Valencia",
-                            "awayTeam": "roster13",
-                            "awayTeamName": "Brighton",
-                            "awayRosterUrl": "./rosters/roster13.htm",
-                            "awayRosterFile": "roster13.htm",
+                            "status": "completed",
+                            "matchupText": "Brighton 134, @Valencia 87",
+                            "boxscoreUrl": "./boxes/box41-1.htm",
+                            "boxscoreFile": "box41-1.htm",
                             "homeTeam": "roster28",
                             "homeTeamName": "Valencia",
-                            "homeRosterUrl": "./rosters/roster28.htm",
-                            "homeRosterFile": "roster28.htm",
+                            "homeScore": 87,
+                            "awayTeam": "roster13",
+                            "awayTeamName": "Brighton",
+                            "awayScore": 134,
+                            "winner": "roster13",
+                            "winnerName": "Brighton",
+                            "margin": 47,
                             "rowClass": "row1"
                         }
                     ]
@@ -740,16 +791,19 @@
                     "date": "11/30/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Benfica @ Juventus",
-                            "awayTeam": "roster12",
-                            "awayTeamName": "Benfica",
-                            "awayRosterUrl": "./rosters/roster12.htm",
-                            "awayRosterFile": "roster12.htm",
+                            "status": "completed",
+                            "matchupText": "Benfica 124, @Juventus 91",
+                            "boxscoreUrl": "./boxes/box44-1.htm",
+                            "boxscoreFile": "box44-1.htm",
                             "homeTeam": "roster19",
                             "homeTeamName": "Juventus",
-                            "homeRosterUrl": "./rosters/roster19.htm",
-                            "homeRosterFile": "roster19.htm",
+                            "homeScore": 91,
+                            "awayTeam": "roster12",
+                            "awayTeamName": "Benfica",
+                            "awayScore": 124,
+                            "winner": "roster12",
+                            "winnerName": "Benfica",
+                            "margin": 33,
                             "rowClass": "row1"
                         }
                     ]
@@ -758,16 +812,19 @@
                     "date": "12/1/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Marseille @ Manchester United",
-                            "awayTeam": "roster21",
-                            "awayTeamName": "Marseille",
-                            "awayRosterUrl": "./rosters/roster21.htm",
-                            "awayRosterFile": "roster21.htm",
+                            "status": "completed",
+                            "matchupText": "@Manchester United 114, Marseille 86",
+                            "boxscoreUrl": "./boxes/box45-1.htm",
+                            "boxscoreFile": "box45-1.htm",
                             "homeTeam": "roster20",
                             "homeTeamName": "Manchester United",
-                            "homeRosterUrl": "./rosters/roster20.htm",
-                            "homeRosterFile": "roster20.htm",
+                            "homeScore": 114,
+                            "awayTeam": "roster21",
+                            "awayTeamName": "Marseille",
+                            "awayScore": 86,
+                            "winner": "roster20",
+                            "winnerName": "Manchester United",
+                            "margin": 28,
                             "rowClass": "row1"
                         }
                     ]
@@ -776,16 +833,19 @@
                     "date": "12/4/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Real Madrid @ ACF Fiorentina",
-                            "awayTeam": "roster24",
-                            "awayTeamName": "Real Madrid",
-                            "awayRosterUrl": "./rosters/roster24.htm",
-                            "awayRosterFile": "roster24.htm",
+                            "status": "completed",
+                            "matchupText": "@ACF Fiorentina 98, Real Madrid 91",
+                            "boxscoreUrl": "./boxes/box48-1.htm",
+                            "boxscoreFile": "box48-1.htm",
                             "homeTeam": "roster11",
                             "homeTeamName": "ACF Fiorentina",
-                            "homeRosterUrl": "./rosters/roster11.htm",
-                            "homeRosterFile": "roster11.htm",
+                            "homeScore": 98,
+                            "awayTeam": "roster24",
+                            "awayTeamName": "Real Madrid",
+                            "awayScore": 91,
+                            "winner": "roster11",
+                            "winnerName": "ACF Fiorentina",
+                            "margin": 7,
                             "rowClass": "row1"
                         }
                     ]
@@ -794,16 +854,19 @@
                     "date": "12/7/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Valencia @ Atletico Madrid",
-                            "awayTeam": "roster28",
-                            "awayTeamName": "Valencia",
-                            "awayRosterUrl": "./rosters/roster28.htm",
-                            "awayRosterFile": "roster28.htm",
+                            "status": "completed",
+                            "matchupText": "@Atletico Madrid 121, Valencia 95",
+                            "boxscoreUrl": "./boxes/box51-1.htm",
+                            "boxscoreFile": "box51-1.htm",
                             "homeTeam": "roster9",
                             "homeTeamName": "Atletico Madrid",
-                            "homeRosterUrl": "./rosters/roster9.htm",
-                            "homeRosterFile": "roster9.htm",
+                            "homeScore": 121,
+                            "awayTeam": "roster28",
+                            "awayTeamName": "Valencia",
+                            "awayScore": 95,
+                            "winner": "roster9",
+                            "winnerName": "Atletico Madrid",
+                            "margin": 26,
                             "rowClass": "row1"
                         }
                     ]
@@ -812,16 +875,19 @@
                     "date": "12/8/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Aston Villa @ Monaco",
-                            "awayTeam": "roster8",
-                            "awayTeamName": "Aston Villa",
-                            "awayRosterUrl": "./rosters/roster8.htm",
-                            "awayRosterFile": "roster8.htm",
+                            "status": "completed",
+                            "matchupText": "@Monaco 111, Aston Villa 104",
+                            "boxscoreUrl": "./boxes/box52-1.htm",
+                            "boxscoreFile": "box52-1.htm",
                             "homeTeam": "roster22",
                             "homeTeamName": "Monaco",
-                            "homeRosterUrl": "./rosters/roster22.htm",
-                            "homeRosterFile": "roster22.htm",
+                            "homeScore": 111,
+                            "awayTeam": "roster8",
+                            "awayTeamName": "Aston Villa",
+                            "awayScore": 104,
+                            "winner": "roster22",
+                            "winnerName": "Monaco",
+                            "margin": 7,
                             "rowClass": "row1"
                         }
                     ]
@@ -830,16 +896,19 @@
                     "date": "12/12/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Barcelona @ ACF Fiorentina",
-                            "awayTeam": "roster10",
-                            "awayTeamName": "Barcelona",
-                            "awayRosterUrl": "./rosters/roster10.htm",
-                            "awayRosterFile": "roster10.htm",
+                            "status": "completed",
+                            "matchupText": "@ACF Fiorentina 119, Barcelona 103",
+                            "boxscoreUrl": "./boxes/box56-1.htm",
+                            "boxscoreFile": "box56-1.htm",
                             "homeTeam": "roster11",
                             "homeTeamName": "ACF Fiorentina",
-                            "homeRosterUrl": "./rosters/roster11.htm",
-                            "homeRosterFile": "roster11.htm",
+                            "homeScore": 119,
+                            "awayTeam": "roster10",
+                            "awayTeamName": "Barcelona",
+                            "awayScore": 103,
+                            "winner": "roster11",
+                            "winnerName": "ACF Fiorentina",
+                            "margin": 16,
                             "rowClass": "row1"
                         }
                     ]
@@ -848,16 +917,19 @@
                     "date": "12/15/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Valencia @ AFC Richmond",
-                            "awayTeam": "roster28",
-                            "awayTeamName": "Valencia",
-                            "awayRosterUrl": "./rosters/roster28.htm",
-                            "awayRosterFile": "roster28.htm",
+                            "status": "completed",
+                            "matchupText": "@AFC Richmond 120, Valencia 73",
+                            "boxscoreUrl": "./boxes/box59-1.htm",
+                            "boxscoreFile": "box59-1.htm",
                             "homeTeam": "roster6",
                             "homeTeamName": "AFC Richmond",
-                            "homeRosterUrl": "./rosters/roster6.htm",
-                            "homeRosterFile": "roster6.htm",
+                            "homeScore": 120,
+                            "awayTeam": "roster28",
+                            "awayTeamName": "Valencia",
+                            "awayScore": 73,
+                            "winner": "roster6",
+                            "winnerName": "AFC Richmond",
+                            "margin": 47,
                             "rowClass": "row1"
                         }
                     ]
@@ -866,16 +938,19 @@
                     "date": "12/16/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Manchester United @ Benfica",
-                            "awayTeam": "roster20",
-                            "awayTeamName": "Manchester United",
-                            "awayRosterUrl": "./rosters/roster20.htm",
-                            "awayRosterFile": "roster20.htm",
+                            "status": "completed",
+                            "matchupText": "@Benfica 108, Manchester United 82",
+                            "boxscoreUrl": "./boxes/box60-1.htm",
+                            "boxscoreFile": "box60-1.htm",
                             "homeTeam": "roster12",
                             "homeTeamName": "Benfica",
-                            "homeRosterUrl": "./rosters/roster12.htm",
-                            "homeRosterFile": "roster12.htm",
+                            "homeScore": 108,
+                            "awayTeam": "roster20",
+                            "awayTeamName": "Manchester United",
+                            "awayScore": 82,
+                            "winner": "roster12",
+                            "winnerName": "Benfica",
+                            "margin": 26,
                             "rowClass": "row1"
                         }
                     ]
@@ -884,16 +959,19 @@
                     "date": "12/17/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "AC Sparta Praha @ Tottenham Hotspur",
-                            "awayTeam": "roster25",
-                            "awayTeamName": "AC Sparta Praha",
-                            "awayRosterUrl": "./rosters/roster25.htm",
-                            "awayRosterFile": "roster25.htm",
+                            "status": "completed",
+                            "matchupText": "@Tottenham Hotspur 120, AC Sparta Praha 105",
+                            "boxscoreUrl": "./boxes/box61-1.htm",
+                            "boxscoreFile": "box61-1.htm",
                             "homeTeam": "roster27",
                             "homeTeamName": "Tottenham Hotspur",
-                            "homeRosterUrl": "./rosters/roster27.htm",
-                            "homeRosterFile": "roster27.htm",
+                            "homeScore": 120,
+                            "awayTeam": "roster25",
+                            "awayTeamName": "AC Sparta Praha",
+                            "awayScore": 105,
+                            "winner": "roster27",
+                            "winnerName": "Tottenham Hotspur",
+                            "margin": 15,
                             "rowClass": "row1"
                         }
                     ]
@@ -902,16 +980,19 @@
                     "date": "12/19/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Brighton @ Monaco",
-                            "awayTeam": "roster13",
-                            "awayTeamName": "Brighton",
-                            "awayRosterUrl": "./rosters/roster13.htm",
-                            "awayRosterFile": "roster13.htm",
+                            "status": "completed",
+                            "matchupText": "Brighton 102, @Monaco 85",
+                            "boxscoreUrl": "./boxes/box63-1.htm",
+                            "boxscoreFile": "box63-1.htm",
                             "homeTeam": "roster22",
                             "homeTeamName": "Monaco",
-                            "homeRosterUrl": "./rosters/roster22.htm",
-                            "homeRosterFile": "roster22.htm",
+                            "homeScore": 85,
+                            "awayTeam": "roster13",
+                            "awayTeamName": "Brighton",
+                            "awayScore": 102,
+                            "winner": "roster13",
+                            "winnerName": "Brighton",
+                            "margin": 17,
                             "rowClass": "row1"
                         }
                     ]
@@ -920,29 +1001,35 @@
                     "date": "12/21/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Manchester City @ Atletico Madrid",
-                            "awayTeam": "roster16",
-                            "awayTeamName": "Manchester City",
-                            "awayRosterUrl": "./rosters/roster16.htm",
-                            "awayRosterFile": "roster16.htm",
+                            "status": "completed",
+                            "matchupText": "Manchester City 131, @Atletico Madrid 105",
+                            "boxscoreUrl": "./boxes/box65-1.htm",
+                            "boxscoreFile": "box65-1.htm",
                             "homeTeam": "roster9",
                             "homeTeamName": "Atletico Madrid",
-                            "homeRosterUrl": "./rosters/roster9.htm",
-                            "homeRosterFile": "roster9.htm",
+                            "homeScore": 105,
+                            "awayTeam": "roster16",
+                            "awayTeamName": "Manchester City",
+                            "awayScore": 131,
+                            "winner": "roster16",
+                            "winnerName": "Manchester City",
+                            "margin": 26,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "FL Fart @ AC Sparta Praha",
-                            "awayTeam": "roster17",
-                            "awayTeamName": "FL Fart",
-                            "awayRosterUrl": "./rosters/roster17.htm",
-                            "awayRosterFile": "roster17.htm",
+                            "status": "completed",
+                            "matchupText": "@AC Sparta Praha 117, FL Fart 115",
+                            "boxscoreUrl": "./boxes/box65-2.htm",
+                            "boxscoreFile": "box65-2.htm",
                             "homeTeam": "roster25",
                             "homeTeamName": "AC Sparta Praha",
-                            "homeRosterUrl": "./rosters/roster25.htm",
-                            "homeRosterFile": "roster25.htm",
+                            "homeScore": 117,
+                            "awayTeam": "roster17",
+                            "awayTeamName": "FL Fart",
+                            "awayScore": 115,
+                            "winner": "roster25",
+                            "winnerName": "AC Sparta Praha",
+                            "margin": 2,
                             "rowClass": "row2"
                         }
                     ]
@@ -951,16 +1038,19 @@
                     "date": "12/22/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Arsenal @ ACF Fiorentina",
-                            "awayTeam": "roster26",
-                            "awayTeamName": "Arsenal",
-                            "awayRosterUrl": "./rosters/roster26.htm",
-                            "awayRosterFile": "roster26.htm",
+                            "status": "completed",
+                            "matchupText": "Arsenal 127, @ACF Fiorentina 123",
+                            "boxscoreUrl": "./boxes/box66-1.htm",
+                            "boxscoreFile": "box66-1.htm",
                             "homeTeam": "roster11",
                             "homeTeamName": "ACF Fiorentina",
-                            "homeRosterUrl": "./rosters/roster11.htm",
-                            "homeRosterFile": "roster11.htm",
+                            "homeScore": 123,
+                            "awayTeam": "roster26",
+                            "awayTeamName": "Arsenal",
+                            "awayScore": 127,
+                            "winner": "roster26",
+                            "winnerName": "Arsenal",
+                            "margin": 4,
                             "rowClass": "row1"
                         }
                     ]
@@ -969,16 +1059,19 @@
                     "date": "12/25/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Barcelona @ AC Sparta Praha",
-                            "awayTeam": "roster10",
-                            "awayTeamName": "Barcelona",
-                            "awayRosterUrl": "./rosters/roster10.htm",
-                            "awayRosterFile": "roster10.htm",
+                            "status": "completed",
+                            "matchupText": "Barcelona 111, @AC Sparta Praha 93",
+                            "boxscoreUrl": "./boxes/box69-1.htm",
+                            "boxscoreFile": "box69-1.htm",
                             "homeTeam": "roster25",
                             "homeTeamName": "AC Sparta Praha",
-                            "homeRosterUrl": "./rosters/roster25.htm",
-                            "homeRosterFile": "roster25.htm",
+                            "homeScore": 93,
+                            "awayTeam": "roster10",
+                            "awayTeamName": "Barcelona",
+                            "awayScore": 111,
+                            "winner": "roster10",
+                            "winnerName": "Barcelona",
+                            "margin": 18,
                             "rowClass": "row1"
                         }
                     ]
@@ -987,16 +1080,19 @@
                     "date": "12/28/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Chelsea @ Manchester City",
-                            "awayTeam": "roster14",
-                            "awayTeamName": "Chelsea",
-                            "awayRosterUrl": "./rosters/roster14.htm",
-                            "awayRosterFile": "roster14.htm",
+                            "status": "completed",
+                            "matchupText": "Chelsea 117, @Manchester City 116",
+                            "boxscoreUrl": "./boxes/box72-1.htm",
+                            "boxscoreFile": "box72-1.htm",
                             "homeTeam": "roster16",
                             "homeTeamName": "Manchester City",
-                            "homeRosterUrl": "./rosters/roster16.htm",
-                            "homeRosterFile": "roster16.htm",
+                            "homeScore": 116,
+                            "awayTeam": "roster14",
+                            "awayTeamName": "Chelsea",
+                            "awayScore": 117,
+                            "winner": "roster14",
+                            "winnerName": "Chelsea",
+                            "margin": 1,
                             "rowClass": "row1"
                         }
                     ]
@@ -1005,16 +1101,19 @@
                     "date": "12/29/1988",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Inter Milan @ FL Fart",
-                            "awayTeam": "roster18",
-                            "awayTeamName": "Inter Milan",
-                            "awayRosterUrl": "./rosters/roster18.htm",
-                            "awayRosterFile": "roster18.htm",
+                            "status": "completed",
+                            "matchupText": "@FL Fart 125, Inter Milan 116",
+                            "boxscoreUrl": "./boxes/box73-1.htm",
+                            "boxscoreFile": "box73-1.htm",
                             "homeTeam": "roster17",
                             "homeTeamName": "FL Fart",
-                            "homeRosterUrl": "./rosters/roster17.htm",
-                            "homeRosterFile": "roster17.htm",
+                            "homeScore": 125,
+                            "awayTeam": "roster18",
+                            "awayTeamName": "Inter Milan",
+                            "awayScore": 116,
+                            "winner": "roster17",
+                            "winnerName": "FL Fart",
+                            "margin": 9,
                             "rowClass": "row1"
                         }
                     ]
@@ -1023,16 +1122,19 @@
                     "date": "1/2/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Real Madrid @ Crystal Palace",
-                            "awayTeam": "roster24",
-                            "awayTeamName": "Real Madrid",
-                            "awayRosterUrl": "./rosters/roster24.htm",
-                            "awayRosterFile": "roster24.htm",
+                            "status": "completed",
+                            "matchupText": "Real Madrid 121, @Crystal Palace 104",
+                            "boxscoreUrl": "./boxes/box77-1.htm",
+                            "boxscoreFile": "box77-1.htm",
                             "homeTeam": "roster15",
                             "homeTeamName": "Crystal Palace",
-                            "homeRosterUrl": "./rosters/roster15.htm",
-                            "homeRosterFile": "roster15.htm",
+                            "homeScore": 104,
+                            "awayTeam": "roster24",
+                            "awayTeamName": "Real Madrid",
+                            "awayScore": 121,
+                            "winner": "roster24",
+                            "winnerName": "Real Madrid",
+                            "margin": 17,
                             "rowClass": "row1"
                         }
                     ]
@@ -1041,29 +1143,35 @@
                     "date": "1/3/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Inter Milan @ Arsenal",
-                            "awayTeam": "roster18",
-                            "awayTeamName": "Inter Milan",
-                            "awayRosterUrl": "./rosters/roster18.htm",
-                            "awayRosterFile": "roster18.htm",
+                            "status": "completed",
+                            "matchupText": "@Arsenal 126, Inter Milan 100",
+                            "boxscoreUrl": "./boxes/box78-1.htm",
+                            "boxscoreFile": "box78-1.htm",
                             "homeTeam": "roster26",
                             "homeTeamName": "Arsenal",
-                            "homeRosterUrl": "./rosters/roster26.htm",
-                            "homeRosterFile": "roster26.htm",
+                            "homeScore": 126,
+                            "awayTeam": "roster18",
+                            "awayTeamName": "Inter Milan",
+                            "awayScore": 100,
+                            "winner": "roster26",
+                            "winnerName": "Arsenal",
+                            "margin": 26,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "AC Milan @ Valencia",
-                            "awayTeam": "roster5",
-                            "awayTeamName": "AC Milan",
-                            "awayRosterUrl": "./rosters/roster5.htm",
-                            "awayRosterFile": "roster5.htm",
+                            "status": "completed",
+                            "matchupText": "@Valencia 116, AC Milan 111",
+                            "boxscoreUrl": "./boxes/box78-2.htm",
+                            "boxscoreFile": "box78-2.htm",
                             "homeTeam": "roster28",
                             "homeTeamName": "Valencia",
-                            "homeRosterUrl": "./rosters/roster28.htm",
-                            "homeRosterFile": "roster28.htm",
+                            "homeScore": 116,
+                            "awayTeam": "roster5",
+                            "awayTeamName": "AC Milan",
+                            "awayScore": 111,
+                            "winner": "roster28",
+                            "winnerName": "Valencia",
+                            "margin": 5,
                             "rowClass": "row2"
                         }
                     ]
@@ -1072,29 +1180,35 @@
                     "date": "1/9/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "FL Fart @ Benfica",
-                            "awayTeam": "roster17",
-                            "awayTeamName": "FL Fart",
-                            "awayRosterUrl": "./rosters/roster17.htm",
-                            "awayRosterFile": "roster17.htm",
+                            "status": "completed",
+                            "matchupText": "@Benfica 118, FL Fart 114",
+                            "boxscoreUrl": "./boxes/box84-1.htm",
+                            "boxscoreFile": "box84-1.htm",
                             "homeTeam": "roster12",
                             "homeTeamName": "Benfica",
-                            "homeRosterUrl": "./rosters/roster12.htm",
-                            "homeRosterFile": "roster12.htm",
+                            "homeScore": 118,
+                            "awayTeam": "roster17",
+                            "awayTeamName": "FL Fart",
+                            "awayScore": 114,
+                            "winner": "roster12",
+                            "winnerName": "Benfica",
+                            "margin": 4,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Aston Villa @ Atletico Madrid",
-                            "awayTeam": "roster8",
-                            "awayTeamName": "Aston Villa",
-                            "awayRosterUrl": "./rosters/roster8.htm",
-                            "awayRosterFile": "roster8.htm",
+                            "status": "completed",
+                            "matchupText": "Aston Villa 124, @Atletico Madrid 116",
+                            "boxscoreUrl": "./boxes/box84-2.htm",
+                            "boxscoreFile": "box84-2.htm",
                             "homeTeam": "roster9",
                             "homeTeamName": "Atletico Madrid",
-                            "homeRosterUrl": "./rosters/roster9.htm",
-                            "homeRosterFile": "roster9.htm",
+                            "homeScore": 116,
+                            "awayTeam": "roster8",
+                            "awayTeamName": "Aston Villa",
+                            "awayScore": 124,
+                            "winner": "roster8",
+                            "winnerName": "Aston Villa",
+                            "margin": 8,
                             "rowClass": "row2"
                         }
                     ]
@@ -1103,29 +1217,35 @@
                     "date": "1/10/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Juventus @ Inter Milan",
-                            "awayTeam": "roster19",
-                            "awayTeamName": "Juventus",
-                            "awayRosterUrl": "./rosters/roster19.htm",
-                            "awayRosterFile": "roster19.htm",
+                            "status": "completed",
+                            "matchupText": "@Inter Milan 132, Juventus 115",
+                            "boxscoreUrl": "./boxes/box85-1.htm",
+                            "boxscoreFile": "box85-1.htm",
                             "homeTeam": "roster18",
                             "homeTeamName": "Inter Milan",
-                            "homeRosterUrl": "./rosters/roster18.htm",
-                            "homeRosterFile": "roster18.htm",
+                            "homeScore": 132,
+                            "awayTeam": "roster19",
+                            "awayTeamName": "Juventus",
+                            "awayScore": 115,
+                            "winner": "roster18",
+                            "winnerName": "Inter Milan",
+                            "margin": 17,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Monaco @ Paris Saint-Germain",
-                            "awayTeam": "roster22",
-                            "awayTeamName": "Monaco",
-                            "awayRosterUrl": "./rosters/roster22.htm",
-                            "awayRosterFile": "roster22.htm",
+                            "status": "completed",
+                            "matchupText": "@Paris Saint-Germain 134, Monaco 111",
+                            "boxscoreUrl": "./boxes/box85-2.htm",
+                            "boxscoreFile": "box85-2.htm",
                             "homeTeam": "roster23",
                             "homeTeamName": "Paris Saint-Germain",
-                            "homeRosterUrl": "./rosters/roster23.htm",
-                            "homeRosterFile": "roster23.htm",
+                            "homeScore": 134,
+                            "awayTeam": "roster22",
+                            "awayTeamName": "Monaco",
+                            "awayScore": 111,
+                            "winner": "roster23",
+                            "winnerName": "Paris Saint-Germain",
+                            "margin": 23,
                             "rowClass": "row2"
                         }
                     ]
@@ -1134,29 +1254,35 @@
                     "date": "1/13/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "FL Fart @ Crystal Palace",
-                            "awayTeam": "roster17",
-                            "awayTeamName": "FL Fart",
-                            "awayRosterUrl": "./rosters/roster17.htm",
-                            "awayRosterFile": "roster17.htm",
+                            "status": "completed",
+                            "matchupText": "@Crystal Palace 128, FL Fart 117",
+                            "boxscoreUrl": "./boxes/box88-1.htm",
+                            "boxscoreFile": "box88-1.htm",
                             "homeTeam": "roster15",
                             "homeTeamName": "Crystal Palace",
-                            "homeRosterUrl": "./rosters/roster15.htm",
-                            "homeRosterFile": "roster15.htm",
+                            "homeScore": 128,
+                            "awayTeam": "roster17",
+                            "awayTeamName": "FL Fart",
+                            "awayScore": 117,
+                            "winner": "roster15",
+                            "winnerName": "Crystal Palace",
+                            "margin": 11,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "AC Milan @ Barcelona",
-                            "awayTeam": "roster5",
-                            "awayTeamName": "AC Milan",
-                            "awayRosterUrl": "./rosters/roster5.htm",
-                            "awayRosterFile": "roster5.htm",
+                            "status": "completed",
+                            "matchupText": "@Barcelona 102, AC Milan 93",
+                            "boxscoreUrl": "./boxes/box88-2.htm",
+                            "boxscoreFile": "box88-2.htm",
                             "homeTeam": "roster10",
                             "homeTeamName": "Barcelona",
-                            "homeRosterUrl": "./rosters/roster10.htm",
-                            "homeRosterFile": "roster10.htm",
+                            "homeScore": 102,
+                            "awayTeam": "roster5",
+                            "awayTeamName": "AC Milan",
+                            "awayScore": 93,
+                            "winner": "roster10",
+                            "winnerName": "Barcelona",
+                            "margin": 9,
                             "rowClass": "row2"
                         }
                     ]
@@ -1165,29 +1291,35 @@
                     "date": "1/18/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Arsenal @ AFC Richmond",
-                            "awayTeam": "roster26",
-                            "awayTeamName": "Arsenal",
-                            "awayRosterUrl": "./rosters/roster26.htm",
-                            "awayRosterFile": "roster26.htm",
+                            "status": "completed",
+                            "matchupText": "Arsenal 135, @AFC Richmond 125",
+                            "boxscoreUrl": "./boxes/box93-1.htm",
+                            "boxscoreFile": "box93-1.htm",
                             "homeTeam": "roster6",
                             "homeTeamName": "AFC Richmond",
-                            "homeRosterUrl": "./rosters/roster6.htm",
-                            "homeRosterFile": "roster6.htm",
+                            "homeScore": 125,
+                            "awayTeam": "roster26",
+                            "awayTeamName": "Arsenal",
+                            "awayScore": 135,
+                            "winner": "roster26",
+                            "winnerName": "Arsenal",
+                            "margin": 10,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "ACF Fiorentina @ Chelsea",
-                            "awayTeam": "roster11",
-                            "awayTeamName": "ACF Fiorentina",
-                            "awayRosterUrl": "./rosters/roster11.htm",
-                            "awayRosterFile": "roster11.htm",
+                            "status": "completed",
+                            "matchupText": "ACF Fiorentina 110, @Chelsea 107",
+                            "boxscoreUrl": "./boxes/box93-2.htm",
+                            "boxscoreFile": "box93-2.htm",
                             "homeTeam": "roster14",
                             "homeTeamName": "Chelsea",
-                            "homeRosterUrl": "./rosters/roster14.htm",
-                            "homeRosterFile": "roster14.htm",
+                            "homeScore": 107,
+                            "awayTeam": "roster11",
+                            "awayTeamName": "ACF Fiorentina",
+                            "awayScore": 110,
+                            "winner": "roster11",
+                            "winnerName": "ACF Fiorentina",
+                            "margin": 3,
                             "rowClass": "row2"
                         }
                     ]
@@ -1196,16 +1328,19 @@
                     "date": "1/21/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "AC Milan @ Juventus",
-                            "awayTeam": "roster5",
-                            "awayTeamName": "AC Milan",
-                            "awayRosterUrl": "./rosters/roster5.htm",
-                            "awayRosterFile": "roster5.htm",
+                            "status": "completed",
+                            "matchupText": "@Juventus 110, AC Milan 101",
+                            "boxscoreUrl": "./boxes/box96-1.htm",
+                            "boxscoreFile": "box96-1.htm",
                             "homeTeam": "roster19",
                             "homeTeamName": "Juventus",
-                            "homeRosterUrl": "./rosters/roster19.htm",
-                            "homeRosterFile": "roster19.htm",
+                            "homeScore": 110,
+                            "awayTeam": "roster5",
+                            "awayTeamName": "AC Milan",
+                            "awayScore": 101,
+                            "winner": "roster19",
+                            "winnerName": "Juventus",
+                            "margin": 9,
                             "rowClass": "row1"
                         }
                     ]
@@ -1214,16 +1349,19 @@
                     "date": "1/22/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Atletico Madrid @ Monaco",
-                            "awayTeam": "roster9",
-                            "awayTeamName": "Atletico Madrid",
-                            "awayRosterUrl": "./rosters/roster9.htm",
-                            "awayRosterFile": "roster9.htm",
+                            "status": "completed",
+                            "matchupText": "@Monaco 131, Atletico Madrid 102",
+                            "boxscoreUrl": "./boxes/box97-1.htm",
+                            "boxscoreFile": "box97-1.htm",
                             "homeTeam": "roster22",
                             "homeTeamName": "Monaco",
-                            "homeRosterUrl": "./rosters/roster22.htm",
-                            "homeRosterFile": "roster22.htm",
+                            "homeScore": 131,
+                            "awayTeam": "roster9",
+                            "awayTeamName": "Atletico Madrid",
+                            "awayScore": 102,
+                            "winner": "roster22",
+                            "winnerName": "Monaco",
+                            "margin": 29,
                             "rowClass": "row1"
                         }
                     ]
@@ -1232,16 +1370,19 @@
                     "date": "1/27/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Barcelona @ Ajax",
-                            "awayTeam": "roster10",
-                            "awayTeamName": "Barcelona",
-                            "awayRosterUrl": "./rosters/roster10.htm",
-                            "awayRosterFile": "roster10.htm",
+                            "status": "completed",
+                            "matchupText": "@Ajax 115, Barcelona 87",
+                            "boxscoreUrl": "./boxes/box102-1.htm",
+                            "boxscoreFile": "box102-1.htm",
                             "homeTeam": "roster7",
                             "homeTeamName": "Ajax",
-                            "homeRosterUrl": "./rosters/roster7.htm",
-                            "homeRosterFile": "roster7.htm",
+                            "homeScore": 115,
+                            "awayTeam": "roster10",
+                            "awayTeamName": "Barcelona",
+                            "awayScore": 87,
+                            "winner": "roster7",
+                            "winnerName": "Ajax",
+                            "margin": 28,
                             "rowClass": "row1"
                         }
                     ]
@@ -1250,16 +1391,19 @@
                     "date": "1/28/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Monaco @ Arsenal",
-                            "awayTeam": "roster22",
-                            "awayTeamName": "Monaco",
-                            "awayRosterUrl": "./rosters/roster22.htm",
-                            "awayRosterFile": "roster22.htm",
+                            "status": "completed",
+                            "matchupText": "@Arsenal 127, Monaco 118",
+                            "boxscoreUrl": "./boxes/box103-1.htm",
+                            "boxscoreFile": "box103-1.htm",
                             "homeTeam": "roster26",
                             "homeTeamName": "Arsenal",
-                            "homeRosterUrl": "./rosters/roster26.htm",
-                            "homeRosterFile": "roster26.htm",
+                            "homeScore": 127,
+                            "awayTeam": "roster22",
+                            "awayTeamName": "Monaco",
+                            "awayScore": 118,
+                            "winner": "roster26",
+                            "winnerName": "Arsenal",
+                            "margin": 9,
                             "rowClass": "row1"
                         }
                     ]
@@ -1268,29 +1412,35 @@
                     "date": "1/29/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Chelsea @ Juventus",
-                            "awayTeam": "roster14",
-                            "awayTeamName": "Chelsea",
-                            "awayRosterUrl": "./rosters/roster14.htm",
-                            "awayRosterFile": "roster14.htm",
+                            "status": "completed",
+                            "matchupText": "Chelsea 107, @Juventus 101",
+                            "boxscoreUrl": "./boxes/box104-1.htm",
+                            "boxscoreFile": "box104-1.htm",
                             "homeTeam": "roster19",
                             "homeTeamName": "Juventus",
-                            "homeRosterUrl": "./rosters/roster19.htm",
-                            "homeRosterFile": "roster19.htm",
+                            "homeScore": 101,
+                            "awayTeam": "roster14",
+                            "awayTeamName": "Chelsea",
+                            "awayScore": 107,
+                            "winner": "roster14",
+                            "winnerName": "Chelsea",
+                            "margin": 6,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Crystal Palace @ Valencia",
-                            "awayTeam": "roster15",
-                            "awayTeamName": "Crystal Palace",
-                            "awayRosterUrl": "./rosters/roster15.htm",
-                            "awayRosterFile": "roster15.htm",
+                            "status": "completed",
+                            "matchupText": "@Valencia 110, Crystal Palace 107",
+                            "boxscoreUrl": "./boxes/box104-2.htm",
+                            "boxscoreFile": "box104-2.htm",
                             "homeTeam": "roster28",
                             "homeTeamName": "Valencia",
-                            "homeRosterUrl": "./rosters/roster28.htm",
-                            "homeRosterFile": "roster28.htm",
+                            "homeScore": 110,
+                            "awayTeam": "roster15",
+                            "awayTeamName": "Crystal Palace",
+                            "awayScore": 107,
+                            "winner": "roster28",
+                            "winnerName": "Valencia",
+                            "margin": 3,
                             "rowClass": "row2"
                         }
                     ]
@@ -1299,16 +1449,19 @@
                     "date": "2/1/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Benfica @ Tottenham Hotspur",
-                            "awayTeam": "roster12",
-                            "awayTeamName": "Benfica",
-                            "awayRosterUrl": "./rosters/roster12.htm",
-                            "awayRosterFile": "roster12.htm",
+                            "status": "completed",
+                            "matchupText": "Benfica 111, @Tottenham Hotspur 103",
+                            "boxscoreUrl": "./boxes/box107-1.htm",
+                            "boxscoreFile": "box107-1.htm",
                             "homeTeam": "roster27",
                             "homeTeamName": "Tottenham Hotspur",
-                            "homeRosterUrl": "./rosters/roster27.htm",
-                            "homeRosterFile": "roster27.htm",
+                            "homeScore": 103,
+                            "awayTeam": "roster12",
+                            "awayTeamName": "Benfica",
+                            "awayScore": 111,
+                            "winner": "roster12",
+                            "winnerName": "Benfica",
+                            "margin": 8,
                             "rowClass": "row1"
                         }
                     ]
@@ -1317,16 +1470,19 @@
                     "date": "2/3/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Monaco @ Real Madrid",
-                            "awayTeam": "roster22",
-                            "awayTeamName": "Monaco",
-                            "awayRosterUrl": "./rosters/roster22.htm",
-                            "awayRosterFile": "roster22.htm",
+                            "status": "completed",
+                            "matchupText": "Monaco 124, @Real Madrid 121",
+                            "boxscoreUrl": "./boxes/box109-1.htm",
+                            "boxscoreFile": "box109-1.htm",
                             "homeTeam": "roster24",
                             "homeTeamName": "Real Madrid",
-                            "homeRosterUrl": "./rosters/roster24.htm",
-                            "homeRosterFile": "roster24.htm",
+                            "homeScore": 121,
+                            "awayTeam": "roster22",
+                            "awayTeamName": "Monaco",
+                            "awayScore": 124,
+                            "winner": "roster22",
+                            "winnerName": "Monaco",
+                            "margin": 3,
                             "rowClass": "row1"
                         }
                     ]
@@ -1335,16 +1491,19 @@
                     "date": "2/4/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Atletico Madrid @ AC Sparta Praha",
-                            "awayTeam": "roster9",
-                            "awayTeamName": "Atletico Madrid",
-                            "awayRosterUrl": "./rosters/roster9.htm",
-                            "awayRosterFile": "roster9.htm",
+                            "status": "completed",
+                            "matchupText": "@AC Sparta Praha 132, Atletico Madrid 122",
+                            "boxscoreUrl": "./boxes/box110-1.htm",
+                            "boxscoreFile": "box110-1.htm",
                             "homeTeam": "roster25",
                             "homeTeamName": "AC Sparta Praha",
-                            "homeRosterUrl": "./rosters/roster25.htm",
-                            "homeRosterFile": "roster25.htm",
+                            "homeScore": 132,
+                            "awayTeam": "roster9",
+                            "awayTeamName": "Atletico Madrid",
+                            "awayScore": 122,
+                            "winner": "roster25",
+                            "winnerName": "AC Sparta Praha",
+                            "margin": 10,
                             "rowClass": "row1"
                         }
                     ]
@@ -1353,16 +1512,40 @@
                     "date": "2/9/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Paris Saint-Germain @ Marseille",
-                            "awayTeam": "roster23",
-                            "awayTeamName": "Paris Saint-Germain",
-                            "awayRosterUrl": "./rosters/roster23.htm",
-                            "awayRosterFile": "roster23.htm",
+                            "status": "completed",
+                            "matchupText": "Paris Saint-Germain 137, @Marseille 84",
+                            "boxscoreUrl": "./boxes/box115-1.htm",
+                            "boxscoreFile": "box115-1.htm",
                             "homeTeam": "roster21",
                             "homeTeamName": "Marseille",
-                            "homeRosterUrl": "./rosters/roster21.htm",
-                            "homeRosterFile": "roster21.htm",
+                            "homeScore": 84,
+                            "awayTeam": "roster23",
+                            "awayTeamName": "Paris Saint-Germain",
+                            "awayScore": 137,
+                            "winner": "roster23",
+                            "winnerName": "Paris Saint-Germain",
+                            "margin": 53,
+                            "rowClass": "row1"
+                        }
+                    ]
+                },
+                {
+                    "date": "2/12/1989",
+                    "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "East 166, @West 158",
+                            "boxscoreUrl": "./boxes/box118-1.htm",
+                            "boxscoreFile": "box118-1.htm",
+                            "homeTeam": "West",
+                            "homeTeamName": "West",
+                            "homeScore": 158,
+                            "awayTeam": "East",
+                            "awayTeamName": "East",
+                            "awayScore": 166,
+                            "winner": "East",
+                            "winnerName": "East",
+                            "margin": 8,
                             "rowClass": "row1"
                         }
                     ]
@@ -1371,16 +1554,19 @@
                     "date": "2/16/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Valencia @ Benfica",
-                            "awayTeam": "roster28",
-                            "awayTeamName": "Valencia",
-                            "awayRosterUrl": "./rosters/roster28.htm",
-                            "awayRosterFile": "roster28.htm",
+                            "status": "completed",
+                            "matchupText": "@Benfica 108, Valencia 91",
+                            "boxscoreUrl": "./boxes/box122-1.htm",
+                            "boxscoreFile": "box122-1.htm",
                             "homeTeam": "roster12",
                             "homeTeamName": "Benfica",
-                            "homeRosterUrl": "./rosters/roster12.htm",
-                            "homeRosterFile": "roster12.htm",
+                            "homeScore": 108,
+                            "awayTeam": "roster28",
+                            "awayTeamName": "Valencia",
+                            "awayScore": 91,
+                            "winner": "roster12",
+                            "winnerName": "Benfica",
+                            "margin": 17,
                             "rowClass": "row1"
                         }
                     ]
@@ -1389,16 +1575,19 @@
                     "date": "2/18/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "AFC Richmond @ Manchester United",
-                            "awayTeam": "roster6",
-                            "awayTeamName": "AFC Richmond",
-                            "awayRosterUrl": "./rosters/roster6.htm",
-                            "awayRosterFile": "roster6.htm",
+                            "status": "completed",
+                            "matchupText": "@Manchester United 116, AFC Richmond 100",
+                            "boxscoreUrl": "./boxes/box124-1.htm",
+                            "boxscoreFile": "box124-1.htm",
                             "homeTeam": "roster20",
                             "homeTeamName": "Manchester United",
-                            "homeRosterUrl": "./rosters/roster20.htm",
-                            "homeRosterFile": "roster20.htm",
+                            "homeScore": 116,
+                            "awayTeam": "roster6",
+                            "awayTeamName": "AFC Richmond",
+                            "awayScore": 100,
+                            "winner": "roster20",
+                            "winnerName": "Manchester United",
+                            "margin": 16,
                             "rowClass": "row1"
                         }
                     ]
@@ -1407,16 +1596,19 @@
                     "date": "2/19/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "AC Sparta Praha @ AC Milan",
-                            "awayTeam": "roster25",
-                            "awayTeamName": "AC Sparta Praha",
-                            "awayRosterUrl": "./rosters/roster25.htm",
-                            "awayRosterFile": "roster25.htm",
+                            "status": "completed",
+                            "matchupText": "@AC Milan 116, AC Sparta Praha 110",
+                            "boxscoreUrl": "./boxes/box125-1.htm",
+                            "boxscoreFile": "box125-1.htm",
                             "homeTeam": "roster5",
                             "homeTeamName": "AC Milan",
-                            "homeRosterUrl": "./rosters/roster5.htm",
-                            "homeRosterFile": "roster5.htm",
+                            "homeScore": 116,
+                            "awayTeam": "roster25",
+                            "awayTeamName": "AC Sparta Praha",
+                            "awayScore": 110,
+                            "winner": "roster5",
+                            "winnerName": "AC Milan",
+                            "margin": 6,
                             "rowClass": "row1"
                         }
                     ]
@@ -1425,16 +1617,19 @@
                     "date": "2/21/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Benfica @ Inter Milan",
-                            "awayTeam": "roster12",
-                            "awayTeamName": "Benfica",
-                            "awayRosterUrl": "./rosters/roster12.htm",
-                            "awayRosterFile": "roster12.htm",
+                            "status": "completed",
+                            "matchupText": "Benfica 136, @Inter Milan 128",
+                            "boxscoreUrl": "./boxes/box127-1.htm",
+                            "boxscoreFile": "box127-1.htm",
                             "homeTeam": "roster18",
                             "homeTeamName": "Inter Milan",
-                            "homeRosterUrl": "./rosters/roster18.htm",
-                            "homeRosterFile": "roster18.htm",
+                            "homeScore": 128,
+                            "awayTeam": "roster12",
+                            "awayTeamName": "Benfica",
+                            "awayScore": 136,
+                            "winner": "roster12",
+                            "winnerName": "Benfica",
+                            "margin": 8,
                             "rowClass": "row1"
                         }
                     ]
@@ -1443,16 +1638,19 @@
                     "date": "2/23/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Manchester City @ ACF Fiorentina",
-                            "awayTeam": "roster16",
-                            "awayTeamName": "Manchester City",
-                            "awayRosterUrl": "./rosters/roster16.htm",
-                            "awayRosterFile": "roster16.htm",
+                            "status": "completed",
+                            "matchupText": "@ACF Fiorentina 109, Manchester City 101",
+                            "boxscoreUrl": "./boxes/box129-1.htm",
+                            "boxscoreFile": "box129-1.htm",
                             "homeTeam": "roster11",
                             "homeTeamName": "ACF Fiorentina",
-                            "homeRosterUrl": "./rosters/roster11.htm",
-                            "homeRosterFile": "roster11.htm",
+                            "homeScore": 109,
+                            "awayTeam": "roster16",
+                            "awayTeamName": "Manchester City",
+                            "awayScore": 101,
+                            "winner": "roster11",
+                            "winnerName": "ACF Fiorentina",
+                            "margin": 8,
                             "rowClass": "row1"
                         }
                     ]
@@ -1461,16 +1659,19 @@
                     "date": "2/25/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Marseille @ Barcelona",
-                            "awayTeam": "roster21",
-                            "awayTeamName": "Marseille",
-                            "awayRosterUrl": "./rosters/roster21.htm",
-                            "awayRosterFile": "roster21.htm",
+                            "status": "completed",
+                            "matchupText": "@Barcelona 103, Marseille 86",
+                            "boxscoreUrl": "./boxes/box131-1.htm",
+                            "boxscoreFile": "box131-1.htm",
                             "homeTeam": "roster10",
                             "homeTeamName": "Barcelona",
-                            "homeRosterUrl": "./rosters/roster10.htm",
-                            "homeRosterFile": "roster10.htm",
+                            "homeScore": 103,
+                            "awayTeam": "roster21",
+                            "awayTeamName": "Marseille",
+                            "awayScore": 86,
+                            "winner": "roster10",
+                            "winnerName": "Barcelona",
+                            "margin": 17,
                             "rowClass": "row1"
                         }
                     ]
@@ -1479,16 +1680,19 @@
                     "date": "2/27/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Real Madrid @ Arsenal",
-                            "awayTeam": "roster24",
-                            "awayTeamName": "Real Madrid",
-                            "awayRosterUrl": "./rosters/roster24.htm",
-                            "awayRosterFile": "roster24.htm",
+                            "status": "completed",
+                            "matchupText": "@Arsenal 114, Real Madrid 110",
+                            "boxscoreUrl": "./boxes/box133-1.htm",
+                            "boxscoreFile": "box133-1.htm",
                             "homeTeam": "roster26",
                             "homeTeamName": "Arsenal",
-                            "homeRosterUrl": "./rosters/roster26.htm",
-                            "homeRosterFile": "roster26.htm",
+                            "homeScore": 114,
+                            "awayTeam": "roster24",
+                            "awayTeamName": "Real Madrid",
+                            "awayScore": 110,
+                            "winner": "roster26",
+                            "winnerName": "Arsenal",
+                            "margin": 4,
                             "rowClass": "row1"
                         }
                     ]
@@ -1497,16 +1701,19 @@
                     "date": "2/28/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Brighton @ FL Fart",
-                            "awayTeam": "roster13",
-                            "awayTeamName": "Brighton",
-                            "awayRosterUrl": "./rosters/roster13.htm",
-                            "awayRosterFile": "roster13.htm",
+                            "status": "completed",
+                            "matchupText": "Brighton 118, @FL Fart 112",
+                            "boxscoreUrl": "./boxes/box134-1.htm",
+                            "boxscoreFile": "box134-1.htm",
                             "homeTeam": "roster17",
                             "homeTeamName": "FL Fart",
-                            "homeRosterUrl": "./rosters/roster17.htm",
-                            "homeRosterFile": "roster17.htm",
+                            "homeScore": 112,
+                            "awayTeam": "roster13",
+                            "awayTeamName": "Brighton",
+                            "awayScore": 118,
+                            "winner": "roster13",
+                            "winnerName": "Brighton",
+                            "margin": 6,
                             "rowClass": "row1"
                         }
                     ]
@@ -1515,16 +1722,19 @@
                     "date": "3/1/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "ACF Fiorentina @ Manchester United",
-                            "awayTeam": "roster11",
-                            "awayTeamName": "ACF Fiorentina",
-                            "awayRosterUrl": "./rosters/roster11.htm",
-                            "awayRosterFile": "roster11.htm",
+                            "status": "completed",
+                            "matchupText": "ACF Fiorentina 110, @Manchester United 80",
+                            "boxscoreUrl": "./boxes/box135-1.htm",
+                            "boxscoreFile": "box135-1.htm",
                             "homeTeam": "roster20",
                             "homeTeamName": "Manchester United",
-                            "homeRosterUrl": "./rosters/roster20.htm",
-                            "homeRosterFile": "roster20.htm",
+                            "homeScore": 80,
+                            "awayTeam": "roster11",
+                            "awayTeamName": "ACF Fiorentina",
+                            "awayScore": 110,
+                            "winner": "roster11",
+                            "winnerName": "ACF Fiorentina",
+                            "margin": 30,
                             "rowClass": "row1"
                         }
                     ]
@@ -1533,16 +1743,19 @@
                     "date": "3/2/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Ajax @ AC Milan",
-                            "awayTeam": "roster7",
-                            "awayTeamName": "Ajax",
-                            "awayRosterUrl": "./rosters/roster7.htm",
-                            "awayRosterFile": "roster7.htm",
+                            "status": "completed",
+                            "matchupText": "@AC Milan 143, Ajax 123",
+                            "boxscoreUrl": "./boxes/box136-1.htm",
+                            "boxscoreFile": "box136-1.htm",
                             "homeTeam": "roster5",
                             "homeTeamName": "AC Milan",
-                            "homeRosterUrl": "./rosters/roster5.htm",
-                            "homeRosterFile": "roster5.htm",
+                            "homeScore": 143,
+                            "awayTeam": "roster7",
+                            "awayTeamName": "Ajax",
+                            "awayScore": 123,
+                            "winner": "roster5",
+                            "winnerName": "AC Milan",
+                            "margin": 20,
                             "rowClass": "row1"
                         }
                     ]
@@ -1551,42 +1764,51 @@
                     "date": "3/3/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Crystal Palace @ Chelsea",
-                            "awayTeam": "roster15",
-                            "awayTeamName": "Crystal Palace",
-                            "awayRosterUrl": "./rosters/roster15.htm",
-                            "awayRosterFile": "roster15.htm",
+                            "status": "completed",
+                            "matchupText": "Crystal Palace 121, @Chelsea 109",
+                            "boxscoreUrl": "./boxes/box137-1.htm",
+                            "boxscoreFile": "box137-1.htm",
                             "homeTeam": "roster14",
                             "homeTeamName": "Chelsea",
-                            "homeRosterUrl": "./rosters/roster14.htm",
-                            "homeRosterFile": "roster14.htm",
+                            "homeScore": 109,
+                            "awayTeam": "roster15",
+                            "awayTeamName": "Crystal Palace",
+                            "awayScore": 121,
+                            "winner": "roster15",
+                            "winnerName": "Crystal Palace",
+                            "margin": 12,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Arsenal @ Barcelona",
-                            "awayTeam": "roster26",
-                            "awayTeamName": "Arsenal",
-                            "awayRosterUrl": "./rosters/roster26.htm",
-                            "awayRosterFile": "roster26.htm",
+                            "status": "completed",
+                            "matchupText": "Arsenal 100, @Barcelona 93",
+                            "boxscoreUrl": "./boxes/box137-2.htm",
+                            "boxscoreFile": "box137-2.htm",
                             "homeTeam": "roster10",
                             "homeTeamName": "Barcelona",
-                            "homeRosterUrl": "./rosters/roster10.htm",
-                            "homeRosterFile": "roster10.htm",
+                            "homeScore": 93,
+                            "awayTeam": "roster26",
+                            "awayTeamName": "Arsenal",
+                            "awayScore": 100,
+                            "winner": "roster26",
+                            "winnerName": "Arsenal",
+                            "margin": 7,
                             "rowClass": "row2"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Atletico Madrid @ Marseille",
-                            "awayTeam": "roster9",
-                            "awayTeamName": "Atletico Madrid",
-                            "awayRosterUrl": "./rosters/roster9.htm",
-                            "awayRosterFile": "roster9.htm",
+                            "status": "completed",
+                            "matchupText": "@Marseille 101, Atletico Madrid 81",
+                            "boxscoreUrl": "./boxes/box137-3.htm",
+                            "boxscoreFile": "box137-3.htm",
                             "homeTeam": "roster21",
                             "homeTeamName": "Marseille",
-                            "homeRosterUrl": "./rosters/roster21.htm",
-                            "homeRosterFile": "roster21.htm",
+                            "homeScore": 101,
+                            "awayTeam": "roster9",
+                            "awayTeamName": "Atletico Madrid",
+                            "awayScore": 81,
+                            "winner": "roster21",
+                            "winnerName": "Marseille",
+                            "margin": 20,
                             "rowClass": "row1"
                         }
                     ]
@@ -1595,16 +1817,19 @@
                     "date": "3/7/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "FL Fart @ Ajax",
-                            "awayTeam": "roster17",
-                            "awayTeamName": "FL Fart",
-                            "awayRosterUrl": "./rosters/roster17.htm",
-                            "awayRosterFile": "roster17.htm",
+                            "status": "completed",
+                            "matchupText": "FL Fart 126, @Ajax 118",
+                            "boxscoreUrl": "./boxes/box141-1.htm",
+                            "boxscoreFile": "box141-1.htm",
                             "homeTeam": "roster7",
                             "homeTeamName": "Ajax",
-                            "homeRosterUrl": "./rosters/roster7.htm",
-                            "homeRosterFile": "roster7.htm",
+                            "homeScore": 118,
+                            "awayTeam": "roster17",
+                            "awayTeamName": "FL Fart",
+                            "awayScore": 126,
+                            "winner": "roster17",
+                            "winnerName": "FL Fart",
+                            "margin": 8,
                             "rowClass": "row1"
                         }
                     ]
@@ -1613,16 +1838,19 @@
                     "date": "3/8/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Tottenham Hotspur @ Manchester City",
-                            "awayTeam": "roster27",
-                            "awayTeamName": "Tottenham Hotspur",
-                            "awayRosterUrl": "./rosters/roster27.htm",
-                            "awayRosterFile": "roster27.htm",
+                            "status": "completed",
+                            "matchupText": "@Manchester City 119, Tottenham Hotspur 86",
+                            "boxscoreUrl": "./boxes/box142-1.htm",
+                            "boxscoreFile": "box142-1.htm",
                             "homeTeam": "roster16",
                             "homeTeamName": "Manchester City",
-                            "homeRosterUrl": "./rosters/roster16.htm",
-                            "homeRosterFile": "roster16.htm",
+                            "homeScore": 119,
+                            "awayTeam": "roster27",
+                            "awayTeamName": "Tottenham Hotspur",
+                            "awayScore": 86,
+                            "winner": "roster16",
+                            "winnerName": "Manchester City",
+                            "margin": 33,
                             "rowClass": "row1"
                         }
                     ]
@@ -1631,16 +1859,19 @@
                     "date": "3/10/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "AC Milan @ Aston Villa",
-                            "awayTeam": "roster5",
-                            "awayTeamName": "AC Milan",
-                            "awayRosterUrl": "./rosters/roster5.htm",
-                            "awayRosterFile": "roster5.htm",
+                            "status": "completed",
+                            "matchupText": "AC Milan 128, @Aston Villa 107",
+                            "boxscoreUrl": "./boxes/box144-1.htm",
+                            "boxscoreFile": "box144-1.htm",
                             "homeTeam": "roster8",
                             "homeTeamName": "Aston Villa",
-                            "homeRosterUrl": "./rosters/roster8.htm",
-                            "homeRosterFile": "roster8.htm",
+                            "homeScore": 107,
+                            "awayTeam": "roster5",
+                            "awayTeamName": "AC Milan",
+                            "awayScore": 128,
+                            "winner": "roster5",
+                            "winnerName": "AC Milan",
+                            "margin": 21,
                             "rowClass": "row1"
                         }
                     ]
@@ -1649,16 +1880,19 @@
                     "date": "3/13/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Inter Milan @ Crystal Palace",
-                            "awayTeam": "roster18",
-                            "awayTeamName": "Inter Milan",
-                            "awayRosterUrl": "./rosters/roster18.htm",
-                            "awayRosterFile": "roster18.htm",
+                            "status": "completed",
+                            "matchupText": "@Crystal Palace 134, Inter Milan 123",
+                            "boxscoreUrl": "./boxes/box147-1.htm",
+                            "boxscoreFile": "box147-1.htm",
                             "homeTeam": "roster15",
                             "homeTeamName": "Crystal Palace",
-                            "homeRosterUrl": "./rosters/roster15.htm",
-                            "homeRosterFile": "roster15.htm",
+                            "homeScore": 134,
+                            "awayTeam": "roster18",
+                            "awayTeamName": "Inter Milan",
+                            "awayScore": 123,
+                            "winner": "roster15",
+                            "winnerName": "Crystal Palace",
+                            "margin": 11,
                             "rowClass": "row1"
                         }
                     ]
@@ -1667,16 +1901,19 @@
                     "date": "3/15/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Manchester United @ Valencia",
-                            "awayTeam": "roster20",
-                            "awayTeamName": "Manchester United",
-                            "awayRosterUrl": "./rosters/roster20.htm",
-                            "awayRosterFile": "roster20.htm",
+                            "status": "completed",
+                            "matchupText": "@Valencia 111, Manchester United 93",
+                            "boxscoreUrl": "./boxes/box149-1.htm",
+                            "boxscoreFile": "box149-1.htm",
                             "homeTeam": "roster28",
                             "homeTeamName": "Valencia",
-                            "homeRosterUrl": "./rosters/roster28.htm",
-                            "homeRosterFile": "roster28.htm",
+                            "homeScore": 111,
+                            "awayTeam": "roster20",
+                            "awayTeamName": "Manchester United",
+                            "awayScore": 93,
+                            "winner": "roster28",
+                            "winnerName": "Valencia",
+                            "margin": 18,
                             "rowClass": "row1"
                         }
                     ]
@@ -1685,16 +1922,19 @@
                     "date": "3/18/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Ajax @ Chelsea",
-                            "awayTeam": "roster7",
-                            "awayTeamName": "Ajax",
-                            "awayRosterUrl": "./rosters/roster7.htm",
-                            "awayRosterFile": "roster7.htm",
+                            "status": "completed",
+                            "matchupText": "@Chelsea 118, Ajax 108",
+                            "boxscoreUrl": "./boxes/box152-1.htm",
+                            "boxscoreFile": "box152-1.htm",
                             "homeTeam": "roster14",
                             "homeTeamName": "Chelsea",
-                            "homeRosterUrl": "./rosters/roster14.htm",
-                            "homeRosterFile": "roster14.htm",
+                            "homeScore": 118,
+                            "awayTeam": "roster7",
+                            "awayTeamName": "Ajax",
+                            "awayScore": 108,
+                            "winner": "roster14",
+                            "winnerName": "Chelsea",
+                            "margin": 10,
                             "rowClass": "row1"
                         }
                     ]
@@ -1703,29 +1943,35 @@
                     "date": "3/19/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Monaco @ Crystal Palace",
-                            "awayTeam": "roster22",
-                            "awayTeamName": "Monaco",
-                            "awayRosterUrl": "./rosters/roster22.htm",
-                            "awayRosterFile": "roster22.htm",
+                            "status": "completed",
+                            "matchupText": "Monaco 117, @Crystal Palace 101",
+                            "boxscoreUrl": "./boxes/box153-1.htm",
+                            "boxscoreFile": "box153-1.htm",
                             "homeTeam": "roster15",
                             "homeTeamName": "Crystal Palace",
-                            "homeRosterUrl": "./rosters/roster15.htm",
-                            "homeRosterFile": "roster15.htm",
+                            "homeScore": 101,
+                            "awayTeam": "roster22",
+                            "awayTeamName": "Monaco",
+                            "awayScore": 117,
+                            "winner": "roster22",
+                            "winnerName": "Monaco",
+                            "margin": 16,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Marseille @ Benfica",
-                            "awayTeam": "roster21",
-                            "awayTeamName": "Marseille",
-                            "awayRosterUrl": "./rosters/roster21.htm",
-                            "awayRosterFile": "roster21.htm",
+                            "status": "completed",
+                            "matchupText": "@Benfica 116, Marseille 95",
+                            "boxscoreUrl": "./boxes/box153-2.htm",
+                            "boxscoreFile": "box153-2.htm",
                             "homeTeam": "roster12",
                             "homeTeamName": "Benfica",
-                            "homeRosterUrl": "./rosters/roster12.htm",
-                            "homeRosterFile": "roster12.htm",
+                            "homeScore": 116,
+                            "awayTeam": "roster21",
+                            "awayTeamName": "Marseille",
+                            "awayScore": 95,
+                            "winner": "roster12",
+                            "winnerName": "Benfica",
+                            "margin": 21,
                             "rowClass": "row2"
                         }
                     ]
@@ -1734,16 +1980,19 @@
                     "date": "3/20/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Paris Saint-Germain @ FL Fart",
-                            "awayTeam": "roster23",
-                            "awayTeamName": "Paris Saint-Germain",
-                            "awayRosterUrl": "./rosters/roster23.htm",
-                            "awayRosterFile": "roster23.htm",
+                            "status": "completed",
+                            "matchupText": "Paris Saint-Germain 116, @FL Fart 101",
+                            "boxscoreUrl": "./boxes/box154-1.htm",
+                            "boxscoreFile": "box154-1.htm",
                             "homeTeam": "roster17",
                             "homeTeamName": "FL Fart",
-                            "homeRosterUrl": "./rosters/roster17.htm",
-                            "homeRosterFile": "roster17.htm",
+                            "homeScore": 101,
+                            "awayTeam": "roster23",
+                            "awayTeamName": "Paris Saint-Germain",
+                            "awayScore": 116,
+                            "winner": "roster23",
+                            "winnerName": "Paris Saint-Germain",
+                            "margin": 15,
                             "rowClass": "row1"
                         }
                     ]
@@ -1752,16 +2001,19 @@
                     "date": "3/21/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Manchester City @ Inter Milan",
-                            "awayTeam": "roster16",
-                            "awayTeamName": "Manchester City",
-                            "awayRosterUrl": "./rosters/roster16.htm",
-                            "awayRosterFile": "roster16.htm",
+                            "status": "completed",
+                            "matchupText": "@Inter Milan 114, Manchester City 98",
+                            "boxscoreUrl": "./boxes/box155-1.htm",
+                            "boxscoreFile": "box155-1.htm",
                             "homeTeam": "roster18",
                             "homeTeamName": "Inter Milan",
-                            "homeRosterUrl": "./rosters/roster18.htm",
-                            "homeRosterFile": "roster18.htm",
+                            "homeScore": 114,
+                            "awayTeam": "roster16",
+                            "awayTeamName": "Manchester City",
+                            "awayScore": 98,
+                            "winner": "roster18",
+                            "winnerName": "Inter Milan",
+                            "margin": 16,
                             "rowClass": "row1"
                         }
                     ]
@@ -1770,16 +2022,19 @@
                     "date": "3/23/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Crystal Palace @ Ajax",
-                            "awayTeam": "roster15",
-                            "awayTeamName": "Crystal Palace",
-                            "awayRosterUrl": "./rosters/roster15.htm",
-                            "awayRosterFile": "roster15.htm",
+                            "status": "completed",
+                            "matchupText": "Crystal Palace 134, @Ajax 126",
+                            "boxscoreUrl": "./boxes/box157-1.htm",
+                            "boxscoreFile": "box157-1.htm",
                             "homeTeam": "roster7",
                             "homeTeamName": "Ajax",
-                            "homeRosterUrl": "./rosters/roster7.htm",
-                            "homeRosterFile": "roster7.htm",
+                            "homeScore": 126,
+                            "awayTeam": "roster15",
+                            "awayTeamName": "Crystal Palace",
+                            "awayScore": 134,
+                            "winner": "roster15",
+                            "winnerName": "Crystal Palace",
+                            "margin": 8,
                             "rowClass": "row1"
                         }
                     ]
@@ -1788,42 +2043,51 @@
                     "date": "3/24/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Valencia @ AC Sparta Praha",
-                            "awayTeam": "roster28",
-                            "awayTeamName": "Valencia",
-                            "awayRosterUrl": "./rosters/roster28.htm",
-                            "awayRosterFile": "roster28.htm",
+                            "status": "completed",
+                            "matchupText": "@AC Sparta Praha 93, Valencia 73",
+                            "boxscoreUrl": "./boxes/box158-1.htm",
+                            "boxscoreFile": "box158-1.htm",
                             "homeTeam": "roster25",
                             "homeTeamName": "AC Sparta Praha",
-                            "homeRosterUrl": "./rosters/roster25.htm",
-                            "homeRosterFile": "roster25.htm",
+                            "homeScore": 93,
+                            "awayTeam": "roster28",
+                            "awayTeamName": "Valencia",
+                            "awayScore": 73,
+                            "winner": "roster25",
+                            "winnerName": "AC Sparta Praha",
+                            "margin": 20,
                             "rowClass": "row1"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "Benfica @ Real Madrid",
-                            "awayTeam": "roster12",
-                            "awayTeamName": "Benfica",
-                            "awayRosterUrl": "./rosters/roster12.htm",
-                            "awayRosterFile": "roster12.htm",
+                            "status": "completed",
+                            "matchupText": "@Real Madrid 108, Benfica 87",
+                            "boxscoreUrl": "./boxes/box158-2.htm",
+                            "boxscoreFile": "box158-2.htm",
                             "homeTeam": "roster24",
                             "homeTeamName": "Real Madrid",
-                            "homeRosterUrl": "./rosters/roster24.htm",
-                            "homeRosterFile": "roster24.htm",
+                            "homeScore": 108,
+                            "awayTeam": "roster12",
+                            "awayTeamName": "Benfica",
+                            "awayScore": 87,
+                            "winner": "roster24",
+                            "winnerName": "Real Madrid",
+                            "margin": 21,
                             "rowClass": "row2"
                         },
                         {
-                            "status": "scheduled",
-                            "matchupText": "ACF Fiorentina @ Aston Villa",
-                            "awayTeam": "roster11",
-                            "awayTeamName": "ACF Fiorentina",
-                            "awayRosterUrl": "./rosters/roster11.htm",
-                            "awayRosterFile": "roster11.htm",
+                            "status": "completed",
+                            "matchupText": "ACF Fiorentina 93, @Aston Villa 82",
+                            "boxscoreUrl": "./boxes/box158-3.htm",
+                            "boxscoreFile": "box158-3.htm",
                             "homeTeam": "roster8",
                             "homeTeamName": "Aston Villa",
-                            "homeRosterUrl": "./rosters/roster8.htm",
-                            "homeRosterFile": "roster8.htm",
+                            "homeScore": 82,
+                            "awayTeam": "roster11",
+                            "awayTeamName": "ACF Fiorentina",
+                            "awayScore": 93,
+                            "winner": "roster11",
+                            "winnerName": "ACF Fiorentina",
+                            "margin": 11,
                             "rowClass": "row1"
                         }
                     ]
@@ -1832,16 +2096,19 @@
                     "date": "3/26/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Tottenham Hotspur @ Brighton",
-                            "awayTeam": "roster27",
-                            "awayTeamName": "Tottenham Hotspur",
-                            "awayRosterUrl": "./rosters/roster27.htm",
-                            "awayRosterFile": "roster27.htm",
+                            "status": "completed",
+                            "matchupText": "@Brighton 110, Tottenham Hotspur 93",
+                            "boxscoreUrl": "./boxes/box160-1.htm",
+                            "boxscoreFile": "box160-1.htm",
                             "homeTeam": "roster13",
                             "homeTeamName": "Brighton",
-                            "homeRosterUrl": "./rosters/roster13.htm",
-                            "homeRosterFile": "roster13.htm",
+                            "homeScore": 110,
+                            "awayTeam": "roster27",
+                            "awayTeamName": "Tottenham Hotspur",
+                            "awayScore": 93,
+                            "winner": "roster13",
+                            "winnerName": "Brighton",
+                            "margin": 17,
                             "rowClass": "row1"
                         }
                     ]
@@ -1850,16 +2117,19 @@
                     "date": "3/27/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Chelsea @ Paris Saint-Germain",
-                            "awayTeam": "roster14",
-                            "awayTeamName": "Chelsea",
-                            "awayRosterUrl": "./rosters/roster14.htm",
-                            "awayRosterFile": "roster14.htm",
+                            "status": "completed",
+                            "matchupText": "@Paris Saint-Germain 131, Chelsea 112",
+                            "boxscoreUrl": "./boxes/box161-1.htm",
+                            "boxscoreFile": "box161-1.htm",
                             "homeTeam": "roster23",
                             "homeTeamName": "Paris Saint-Germain",
-                            "homeRosterUrl": "./rosters/roster23.htm",
-                            "homeRosterFile": "roster23.htm",
+                            "homeScore": 131,
+                            "awayTeam": "roster14",
+                            "awayTeamName": "Chelsea",
+                            "awayScore": 112,
+                            "winner": "roster23",
+                            "winnerName": "Paris Saint-Germain",
+                            "margin": 19,
                             "rowClass": "row1"
                         }
                     ]
@@ -1868,16 +2138,19 @@
                     "date": "3/30/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "ACF Fiorentina @ Marseille",
-                            "awayTeam": "roster11",
-                            "awayTeamName": "ACF Fiorentina",
-                            "awayRosterUrl": "./rosters/roster11.htm",
-                            "awayRosterFile": "roster11.htm",
+                            "status": "completed",
+                            "matchupText": "ACF Fiorentina 118, @Marseille 83",
+                            "boxscoreUrl": "./boxes/box164-1.htm",
+                            "boxscoreFile": "box164-1.htm",
                             "homeTeam": "roster21",
                             "homeTeamName": "Marseille",
-                            "homeRosterUrl": "./rosters/roster21.htm",
-                            "homeRosterFile": "roster21.htm",
+                            "homeScore": 83,
+                            "awayTeam": "roster11",
+                            "awayTeamName": "ACF Fiorentina",
+                            "awayScore": 118,
+                            "winner": "roster11",
+                            "winnerName": "ACF Fiorentina",
+                            "margin": 35,
                             "rowClass": "row1"
                         }
                     ]
@@ -1886,16 +2159,19 @@
                     "date": "4/1/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "AFC Richmond @ Chelsea",
-                            "awayTeam": "roster6",
-                            "awayTeamName": "AFC Richmond",
-                            "awayRosterUrl": "./rosters/roster6.htm",
-                            "awayRosterFile": "roster6.htm",
+                            "status": "completed",
+                            "matchupText": "AFC Richmond 108, @Chelsea 103",
+                            "boxscoreUrl": "./boxes/box166-1.htm",
+                            "boxscoreFile": "box166-1.htm",
                             "homeTeam": "roster14",
                             "homeTeamName": "Chelsea",
-                            "homeRosterUrl": "./rosters/roster14.htm",
-                            "homeRosterFile": "roster14.htm",
+                            "homeScore": 103,
+                            "awayTeam": "roster6",
+                            "awayTeamName": "AFC Richmond",
+                            "awayScore": 108,
+                            "winner": "roster6",
+                            "winnerName": "AFC Richmond",
+                            "margin": 5,
                             "rowClass": "row1"
                         }
                     ]
@@ -1904,16 +2180,19 @@
                     "date": "4/2/1989",
                     "games": [
                         {
-                            "status": "scheduled",
-                            "matchupText": "Aston Villa @ Manchester City",
-                            "awayTeam": "roster8",
-                            "awayTeamName": "Aston Villa",
-                            "awayRosterUrl": "./rosters/roster8.htm",
-                            "awayRosterFile": "roster8.htm",
+                            "status": "completed",
+                            "matchupText": "@Manchester City 136, Aston Villa 110",
+                            "boxscoreUrl": "./boxes/box167-1.htm",
+                            "boxscoreFile": "box167-1.htm",
                             "homeTeam": "roster16",
                             "homeTeamName": "Manchester City",
-                            "homeRosterUrl": "./rosters/roster16.htm",
-                            "homeRosterFile": "roster16.htm",
+                            "homeScore": 136,
+                            "awayTeam": "roster8",
+                            "awayTeamName": "Aston Villa",
+                            "awayScore": 110,
+                            "winner": "roster16",
+                            "winnerName": "Manchester City",
+                            "margin": 26,
                             "rowClass": "row1"
                         }
                     ]
@@ -1921,6 +2200,295 @@
                 {
                     "date": "4/6/1989",
                     "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "@Paris Saint-Germain 146, Crystal Palace 129",
+                            "boxscoreUrl": "./boxes/box171-1.htm",
+                            "boxscoreFile": "box171-1.htm",
+                            "homeTeam": "roster23",
+                            "homeTeamName": "Paris Saint-Germain",
+                            "homeScore": 146,
+                            "awayTeam": "roster15",
+                            "awayTeamName": "Crystal Palace",
+                            "awayScore": 129,
+                            "winner": "roster23",
+                            "winnerName": "Paris Saint-Germain",
+                            "margin": 17,
+                            "rowClass": "row1"
+                        }
+                    ]
+                },
+                {
+                    "date": "4/7/1989",
+                    "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "@Barcelona 120, Juventus 91",
+                            "boxscoreUrl": "./boxes/box172-1.htm",
+                            "boxscoreFile": "box172-1.htm",
+                            "homeTeam": "roster10",
+                            "homeTeamName": "Barcelona",
+                            "homeScore": 120,
+                            "awayTeam": "roster19",
+                            "awayTeamName": "Juventus",
+                            "awayScore": 91,
+                            "winner": "roster10",
+                            "winnerName": "Barcelona",
+                            "margin": 29,
+                            "rowClass": "row1"
+                        }
+                    ]
+                },
+                {
+                    "date": "4/9/1989",
+                    "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "AFC Richmond 142, @Manchester City 137",
+                            "boxscoreUrl": "./boxes/box174-1.htm",
+                            "boxscoreFile": "box174-1.htm",
+                            "homeTeam": "roster16",
+                            "homeTeamName": "Manchester City",
+                            "homeScore": 137,
+                            "awayTeam": "roster6",
+                            "awayTeamName": "AFC Richmond",
+                            "awayScore": 142,
+                            "winner": "roster6",
+                            "winnerName": "AFC Richmond",
+                            "margin": 5,
+                            "rowClass": "row1"
+                        }
+                    ]
+                },
+                {
+                    "date": "4/10/1989",
+                    "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "@Real Madrid 124, Ajax 104",
+                            "boxscoreUrl": "./boxes/box175-1.htm",
+                            "boxscoreFile": "box175-1.htm",
+                            "homeTeam": "roster24",
+                            "homeTeamName": "Real Madrid",
+                            "homeScore": 124,
+                            "awayTeam": "roster7",
+                            "awayTeamName": "Ajax",
+                            "awayScore": 104,
+                            "winner": "roster24",
+                            "winnerName": "Real Madrid",
+                            "margin": 20,
+                            "rowClass": "row1"
+                        }
+                    ]
+                },
+                {
+                    "date": "4/11/1989",
+                    "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "@Arsenal 129, Manchester United 113",
+                            "boxscoreUrl": "./boxes/box176-1.htm",
+                            "boxscoreFile": "box176-1.htm",
+                            "homeTeam": "roster26",
+                            "homeTeamName": "Arsenal",
+                            "homeScore": 129,
+                            "awayTeam": "roster20",
+                            "awayTeamName": "Manchester United",
+                            "awayScore": 113,
+                            "winner": "roster26",
+                            "winnerName": "Arsenal",
+                            "margin": 16,
+                            "rowClass": "row1"
+                        }
+                    ]
+                },
+                {
+                    "date": "4/12/1989",
+                    "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "@Brighton 106, Barcelona 97",
+                            "boxscoreUrl": "./boxes/box177-1.htm",
+                            "boxscoreFile": "box177-1.htm",
+                            "homeTeam": "roster13",
+                            "homeTeamName": "Brighton",
+                            "homeScore": 106,
+                            "awayTeam": "roster10",
+                            "awayTeamName": "Barcelona",
+                            "awayScore": 97,
+                            "winner": "roster13",
+                            "winnerName": "Brighton",
+                            "margin": 9,
+                            "rowClass": "row1"
+                        }
+                    ]
+                },
+                {
+                    "date": "4/15/1989",
+                    "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "Real Madrid 110, @Tottenham Hotspur 85",
+                            "boxscoreUrl": "./boxes/box180-1.htm",
+                            "boxscoreFile": "box180-1.htm",
+                            "homeTeam": "roster27",
+                            "homeTeamName": "Tottenham Hotspur",
+                            "homeScore": 85,
+                            "awayTeam": "roster24",
+                            "awayTeamName": "Real Madrid",
+                            "awayScore": 110,
+                            "winner": "roster24",
+                            "winnerName": "Real Madrid",
+                            "margin": 25,
+                            "rowClass": "row1"
+                        },
+                        {
+                            "status": "completed",
+                            "matchupText": "@Inter Milan 136, Paris Saint-Germain 129",
+                            "boxscoreUrl": "./boxes/box180-2.htm",
+                            "boxscoreFile": "box180-2.htm",
+                            "homeTeam": "roster18",
+                            "homeTeamName": "Inter Milan",
+                            "homeScore": 136,
+                            "awayTeam": "roster23",
+                            "awayTeamName": "Paris Saint-Germain",
+                            "awayScore": 129,
+                            "winner": "roster18",
+                            "winnerName": "Inter Milan",
+                            "margin": 7,
+                            "rowClass": "row2"
+                        }
+                    ]
+                },
+                {
+                    "date": "4/16/1989",
+                    "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "@Brighton 130, Arsenal 120",
+                            "boxscoreUrl": "./boxes/box181-1.htm",
+                            "boxscoreFile": "box181-1.htm",
+                            "homeTeam": "roster13",
+                            "homeTeamName": "Brighton",
+                            "homeScore": 130,
+                            "awayTeam": "roster26",
+                            "awayTeamName": "Arsenal",
+                            "awayScore": 120,
+                            "winner": "roster13",
+                            "winnerName": "Brighton",
+                            "margin": 10,
+                            "rowClass": "row1"
+                        }
+                    ]
+                },
+                {
+                    "date": "4/18/1989",
+                    "games": [
+                        {
+                            "status": "completed",
+                            "matchupText": "@Juventus 132, Aston Villa 115",
+                            "boxscoreUrl": "./boxes/box183-1.htm",
+                            "boxscoreFile": "box183-1.htm",
+                            "homeTeam": "roster19",
+                            "homeTeamName": "Juventus",
+                            "homeScore": 132,
+                            "awayTeam": "roster8",
+                            "awayTeamName": "Aston Villa",
+                            "awayScore": 115,
+                            "winner": "roster19",
+                            "winnerName": "Juventus",
+                            "margin": 17,
+                            "rowClass": "row1"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Playoffs",
+            "slug": "playoffs",
+            "days": [
+                {
+                    "date": "4/22/1989",
+                    "games": [
+                        {
+                            "status": "scheduled",
+                            "matchupText": "Chelsea @ Arsenal",
+                            "awayTeam": "roster14",
+                            "awayTeamName": "Chelsea",
+                            "awayRosterUrl": "./rosters/roster14.htm",
+                            "awayRosterFile": "roster14.htm",
+                            "homeTeam": "roster26",
+                            "homeTeamName": "Arsenal",
+                            "homeRosterUrl": "./rosters/roster26.htm",
+                            "homeRosterFile": "roster26.htm",
+                            "rowClass": "row1"
+                        },
+                        {
+                            "status": "scheduled",
+                            "matchupText": "Monaco @ AFC Richmond",
+                            "awayTeam": "roster22",
+                            "awayTeamName": "Monaco",
+                            "awayRosterUrl": "./rosters/roster22.htm",
+                            "awayRosterFile": "roster22.htm",
+                            "homeTeam": "roster6",
+                            "homeTeamName": "AFC Richmond",
+                            "homeRosterUrl": "./rosters/roster6.htm",
+                            "homeRosterFile": "roster6.htm",
+                            "rowClass": "row2"
+                        },
+                        {
+                            "status": "scheduled",
+                            "matchupText": "FL Fart @ ACF Fiorentina",
+                            "awayTeam": "roster17",
+                            "awayTeamName": "FL Fart",
+                            "awayRosterUrl": "./rosters/roster17.htm",
+                            "awayRosterFile": "roster17.htm",
+                            "homeTeam": "roster11",
+                            "homeTeamName": "ACF Fiorentina",
+                            "homeRosterUrl": "./rosters/roster11.htm",
+                            "homeRosterFile": "roster11.htm",
+                            "rowClass": "row1"
+                        },
+                        {
+                            "status": "scheduled",
+                            "matchupText": "AC Milan @ Real Madrid",
+                            "awayTeam": "roster5",
+                            "awayTeamName": "AC Milan",
+                            "awayRosterUrl": "./rosters/roster5.htm",
+                            "awayRosterFile": "roster5.htm",
+                            "homeTeam": "roster24",
+                            "homeTeamName": "Real Madrid",
+                            "homeRosterUrl": "./rosters/roster24.htm",
+                            "homeRosterFile": "roster24.htm",
+                            "rowClass": "row2"
+                        },
+                        {
+                            "status": "scheduled",
+                            "matchupText": "Inter Milan @ Brighton",
+                            "awayTeam": "roster18",
+                            "awayTeamName": "Inter Milan",
+                            "awayRosterUrl": "./rosters/roster18.htm",
+                            "awayRosterFile": "roster18.htm",
+                            "homeTeam": "roster13",
+                            "homeTeamName": "Brighton",
+                            "homeRosterUrl": "./rosters/roster13.htm",
+                            "homeRosterFile": "roster13.htm",
+                            "rowClass": "row1"
+                        },
+                        {
+                            "status": "scheduled",
+                            "matchupText": "Tottenham Hotspur @ Barcelona",
+                            "awayTeam": "roster27",
+                            "awayTeamName": "Tottenham Hotspur",
+                            "awayRosterUrl": "./rosters/roster27.htm",
+                            "awayRosterFile": "roster27.htm",
+                            "homeTeam": "roster10",
+                            "homeTeamName": "Barcelona",
+                            "homeRosterUrl": "./rosters/roster10.htm",
+                            "homeRosterFile": "roster10.htm",
+                            "rowClass": "row2"
+                        },
                         {
                             "status": "scheduled",
                             "matchupText": "Crystal Palace @ Paris Saint-Germain",
@@ -1933,163 +2501,19 @@
                             "homeRosterUrl": "./rosters/roster23.htm",
                             "homeRosterFile": "roster23.htm",
                             "rowClass": "row1"
-                        }
-                    ]
-                },
-                {
-                    "date": "4/7/1989",
-                    "games": [
-                        {
-                            "status": "scheduled",
-                            "matchupText": "Juventus @ Barcelona",
-                            "awayTeam": "roster19",
-                            "awayTeamName": "Juventus",
-                            "awayRosterUrl": "./rosters/roster19.htm",
-                            "awayRosterFile": "roster19.htm",
-                            "homeTeam": "roster10",
-                            "homeTeamName": "Barcelona",
-                            "homeRosterUrl": "./rosters/roster10.htm",
-                            "homeRosterFile": "roster10.htm",
-                            "rowClass": "row1"
-                        }
-                    ]
-                },
-                {
-                    "date": "4/9/1989",
-                    "games": [
-                        {
-                            "status": "scheduled",
-                            "matchupText": "AFC Richmond @ Manchester City",
-                            "awayTeam": "roster6",
-                            "awayTeamName": "AFC Richmond",
-                            "awayRosterUrl": "./rosters/roster6.htm",
-                            "awayRosterFile": "roster6.htm",
-                            "homeTeam": "roster16",
-                            "homeTeamName": "Manchester City",
-                            "homeRosterUrl": "./rosters/roster16.htm",
-                            "homeRosterFile": "roster16.htm",
-                            "rowClass": "row1"
-                        }
-                    ]
-                },
-                {
-                    "date": "4/10/1989",
-                    "games": [
-                        {
-                            "status": "scheduled",
-                            "matchupText": "Ajax @ Real Madrid",
-                            "awayTeam": "roster7",
-                            "awayTeamName": "Ajax",
-                            "awayRosterUrl": "./rosters/roster7.htm",
-                            "awayRosterFile": "roster7.htm",
-                            "homeTeam": "roster24",
-                            "homeTeamName": "Real Madrid",
-                            "homeRosterUrl": "./rosters/roster24.htm",
-                            "homeRosterFile": "roster24.htm",
-                            "rowClass": "row1"
-                        }
-                    ]
-                },
-                {
-                    "date": "4/11/1989",
-                    "games": [
-                        {
-                            "status": "scheduled",
-                            "matchupText": "Manchester United @ Arsenal",
-                            "awayTeam": "roster20",
-                            "awayTeamName": "Manchester United",
-                            "awayRosterUrl": "./rosters/roster20.htm",
-                            "awayRosterFile": "roster20.htm",
-                            "homeTeam": "roster26",
-                            "homeTeamName": "Arsenal",
-                            "homeRosterUrl": "./rosters/roster26.htm",
-                            "homeRosterFile": "roster26.htm",
-                            "rowClass": "row1"
-                        }
-                    ]
-                },
-                {
-                    "date": "4/12/1989",
-                    "games": [
-                        {
-                            "status": "scheduled",
-                            "matchupText": "Barcelona @ Brighton",
-                            "awayTeam": "roster10",
-                            "awayTeamName": "Barcelona",
-                            "awayRosterUrl": "./rosters/roster10.htm",
-                            "awayRosterFile": "roster10.htm",
-                            "homeTeam": "roster13",
-                            "homeTeamName": "Brighton",
-                            "homeRosterUrl": "./rosters/roster13.htm",
-                            "homeRosterFile": "roster13.htm",
-                            "rowClass": "row1"
-                        }
-                    ]
-                },
-                {
-                    "date": "4/15/1989",
-                    "games": [
-                        {
-                            "status": "scheduled",
-                            "matchupText": "Real Madrid @ Tottenham Hotspur",
-                            "awayTeam": "roster24",
-                            "awayTeamName": "Real Madrid",
-                            "awayRosterUrl": "./rosters/roster24.htm",
-                            "awayRosterFile": "roster24.htm",
-                            "homeTeam": "roster27",
-                            "homeTeamName": "Tottenham Hotspur",
-                            "homeRosterUrl": "./rosters/roster27.htm",
-                            "homeRosterFile": "roster27.htm",
-                            "rowClass": "row1"
                         },
                         {
                             "status": "scheduled",
-                            "matchupText": "Paris Saint-Germain @ Inter Milan",
-                            "awayTeam": "roster23",
-                            "awayTeamName": "Paris Saint-Germain",
-                            "awayRosterUrl": "./rosters/roster23.htm",
-                            "awayRosterFile": "roster23.htm",
-                            "homeTeam": "roster18",
-                            "homeTeamName": "Inter Milan",
-                            "homeRosterUrl": "./rosters/roster18.htm",
-                            "homeRosterFile": "roster18.htm",
+                            "matchupText": "AC Sparta Praha @ Benfica",
+                            "awayTeam": "roster25",
+                            "awayTeamName": "AC Sparta Praha",
+                            "awayRosterUrl": "./rosters/roster25.htm",
+                            "awayRosterFile": "roster25.htm",
+                            "homeTeam": "roster12",
+                            "homeTeamName": "Benfica",
+                            "homeRosterUrl": "./rosters/roster12.htm",
+                            "homeRosterFile": "roster12.htm",
                             "rowClass": "row2"
-                        }
-                    ]
-                },
-                {
-                    "date": "4/16/1989",
-                    "games": [
-                        {
-                            "status": "scheduled",
-                            "matchupText": "Arsenal @ Brighton",
-                            "awayTeam": "roster26",
-                            "awayTeamName": "Arsenal",
-                            "awayRosterUrl": "./rosters/roster26.htm",
-                            "awayRosterFile": "roster26.htm",
-                            "homeTeam": "roster13",
-                            "homeTeamName": "Brighton",
-                            "homeRosterUrl": "./rosters/roster13.htm",
-                            "homeRosterFile": "roster13.htm",
-                            "rowClass": "row1"
-                        }
-                    ]
-                },
-                {
-                    "date": "4/18/1989",
-                    "games": [
-                        {
-                            "status": "scheduled",
-                            "matchupText": "Aston Villa @ Juventus",
-                            "awayTeam": "roster8",
-                            "awayTeamName": "Aston Villa",
-                            "awayRosterUrl": "./rosters/roster8.htm",
-                            "awayRosterFile": "roster8.htm",
-                            "homeTeam": "roster19",
-                            "homeTeamName": "Juventus",
-                            "homeRosterUrl": "./rosters/roster19.htm",
-                            "homeRosterFile": "roster19.htm",
-                            "rowClass": "row1"
                         }
                     ]
                 }

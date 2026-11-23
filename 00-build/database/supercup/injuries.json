@@ -2,25 +2,47 @@
     "source": "injuries.htm",
     "injuries": [
         {
-            "pos": "C",
-            "name": "Mark Williams",
+            "pos": "PF",
+            "name": "Chris Bosh",
             "url": "",
-            "team": "roster28",
-            "teamName": "Valencia",
-            "rosterUrl": "./rosters/roster28.htm",
-            "length": "11",
+            "team": "roster26",
+            "teamName": "Arsenal",
+            "rosterUrl": "./rosters/roster26.htm",
+            "length": "16",
+            "injury": "Sprained Ankle",
+            "rowClass": "row1"
+        },
+        {
+            "pos": "SF",
+            "name": "Billy Knight",
+            "url": "",
+            "team": "roster19",
+            "teamName": "Juventus",
+            "rosterUrl": "./rosters/roster19.htm",
+            "length": "5",
+            "injury": "Bruised Jaw",
+            "rowClass": "row2"
+        },
+        {
+            "pos": "C",
+            "name": "Tyrone Corbin",
+            "url": "",
+            "team": "roster8",
+            "teamName": "Aston Villa",
+            "rosterUrl": "./rosters/roster8.htm",
+            "length": "5",
             "injury": "Patellar Tendanitis",
             "rowClass": "row1"
         },
         {
-            "pos": "PF",
-            "name": "A.C. Green",
+            "pos": "SG",
+            "name": "Danny Ainge",
             "url": "",
-            "team": "roster28",
-            "teamName": "Valencia",
-            "rosterUrl": "./rosters/roster28.htm",
-            "length": "6",
-            "injury": "Sprained Knee",
+            "team": "roster18",
+            "teamName": "Inter Milan",
+            "rosterUrl": "./rosters/roster18.htm",
+            "length": "2",
+            "injury": "Dislocated Knee",
             "rowClass": "row2"
         }
     ]

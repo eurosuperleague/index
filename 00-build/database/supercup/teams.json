@@ -50,7 +50,7 @@
             "name": "Michael Cooper",
             "url": "../players/player705.htm",
             "pos": "SF",
-            "age": "30",
+            "age": "31",
             "overall": "147",
             "potential": "147"
         }
@@ -64,7 +64,7 @@
             "name": "Andrew Toney",
             "url": "../players/player709.htm",
             "pos": "SG",
-            "age": "27",
+            "age": "28",
             "overall": "144",
             "potential": "144"
         }
@@ -161,7 +161,7 @@
         "starPlayer": {
             "name": "Jim Paxson",
             "url": "../players/player875.htm",
-            "pos": "SG",
+            "pos": "SF",
             "age": "29",
             "overall": "143",
             "potential": "143"
@@ -176,7 +176,7 @@
             "name": "Rolando Blackman",
             "url": "../players/player871.htm",
             "pos": "SF",
-            "age": "27",
+            "age": "28",
             "overall": "158",
             "potential": "158"
         }
@@ -204,7 +204,7 @@
             "name": "Moses Malone",
             "url": "../players/player872.htm",
             "pos": "C",
-            "age": "31",
+            "age": "32",
             "overall": "150",
             "potential": "150"
         }
@@ -231,7 +231,7 @@
         "starPlayer": {
             "name": "Mike Gminski",
             "url": "../players/player722.htm",
-            "pos": "PF",
+            "pos": "C",
             "age": "27",
             "overall": "146",
             "potential": "146"
@@ -260,7 +260,7 @@
             "name": "Anthony Black",
             "url": "../players/player351.htm",
             "pos": "SF",
-            "age": "22",
+            "age": "23",
             "overall": "131",
             "potential": "145"
         }
@@ -288,7 +288,7 @@
             "name": "Larry Bird",
             "url": "../players/player697.htm",
             "pos": "PF",
-            "age": "28",
+            "age": "29",
             "overall": "156",
             "potential": "156"
         }
@@ -315,7 +315,7 @@
         "starPlayer": {
             "name": "Hubert Davis",
             "url": "../players/player440.htm",
-            "pos": "SF",
+            "pos": "SG",
             "age": "27",
             "overall": "140",
             "potential": "145"
@@ -330,7 +330,7 @@
             "name": "Rod Higgins",
             "url": "../players/player103.htm",
             "pos": "SF",
-            "age": "23",
+            "age": "24",
             "overall": "122",
             "potential": "133"
         }
