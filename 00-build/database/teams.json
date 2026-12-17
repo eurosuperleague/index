@@ -50,7 +50,7 @@
             "name": "Michael Cooper",
             "url": "../players/player705.htm",
             "pos": "SF",
-            "age": "30",
+            "age": "31",
             "overall": "146",
             "potential": "146"
         }
@@ -92,7 +92,7 @@
             "name": "Xavier McDaniel",
             "url": "../players/player238.htm",
             "pos": "SF",
-            "age": "27",
+            "age": "28",
             "overall": "129",
             "potential": "129"
         }
@@ -148,7 +148,7 @@
             "name": "Kiki Vandeweghe",
             "url": "../players/player701.htm",
             "pos": "SF",
-            "age": "28",
+            "age": "29",
             "overall": "174",
             "potential": "174"
         }
@@ -190,7 +190,7 @@
             "name": "Eddie Johnson",
             "url": "../players/player704.htm",
             "pos": "SF",
-            "age": "27",
+            "age": "28",
             "overall": "144",
             "potential": "144"
         }
@@ -232,7 +232,7 @@
             "name": "Mike Gminski",
             "url": "../players/player722.htm",
             "pos": "PF",
-            "age": "27",
+            "age": "28",
             "overall": "145",
             "potential": "146"
         }
@@ -245,7 +245,7 @@
         "starPlayer": {
             "name": "Tony Parker",
             "url": "../players/player1327.htm",
-            "pos": "PG",
+            "pos": "SG",
             "age": "23",
             "overall": "126",
             "potential": "129"

@@ -7,21 +7,21 @@
       "teams": [
         {
           "name": "Paris Saint-Germain",
-          "wins": 27,
+          "wins": 32,
           "losses": 10,
-          "streak": "W3"
+          "streak": "W8"
         },
         {
           "name": "Real Madrid",
-          "wins": 22,
-          "losses": 13,
-          "streak": "W2"
+          "wins": 28,
+          "losses": 14,
+          "streak": "W6"
         },
         {
-          "name": "Arsenal",
-          "wins": 22,
-          "losses": 14,
-          "streak": "L1"
+          "name": "Brighton",
+          "wins": 25,
+          "losses": 17,
+          "streak": "W1"
         }
       ]
     },
@@ -30,21 +30,21 @@
       "teams": [
         {
           "name": "Monaco",
-          "wins": 27,
-          "losses": 11,
-          "streak": "W2"
+          "wins": 30,
+          "losses": 12,
+          "streak": "L1"
         },
         {
           "name": "Chelsea",
-          "wins": 24,
-          "losses": 13,
-          "streak": "L1"
+          "wins": 27,
+          "losses": 15,
+          "streak": "W2"
         },
         {
-          "name": "Inter Milan",
-          "wins": 21,
-          "losses": 17,
-          "streak": "L1"
+          "name": "Crystal Palace",
+          "wins": 24,
+          "losses": 18,
+          "streak": "W3"
         }
       ]
     },
@@ -53,21 +53,21 @@
       "teams": [
         {
           "name": "Tottenham Hotspur",
-          "wins": 25,
-          "losses": 11,
-          "streak": "W4"
+          "wins": 29,
+          "losses": 13,
+          "streak": "W1"
         },
         {
           "name": "Valencia",
-          "wins": 22,
-          "losses": 14,
-          "streak": "W2"
+          "wins": 24,
+          "losses": 18,
+          "streak": "L1"
         },
         {
-          "name": "AC Sparta Praha",
-          "wins": 20,
-          "losses": 17,
-          "streak": "W1"
+          "name": "Manchester United",
+          "wins": 24,
+          "losses": 18,
+          "streak": "L1"
         }
       ]
     }
@@ -75,27 +75,27 @@
   "leaders": [
     {
       "category": "Minutes",
-      "player": "Brad Davis",
-      "team": "Paris Saint-Germain",
-      "value": "40.8"
+      "player": "Bill Cartwright",
+      "team": "AC Milan",
+      "value": "41.0"
     },
     {
       "category": "Points",
       "player": "Kiki Vandeweghe",
       "team": "Brighton",
-      "value": "32.9"
+      "value": "33.3"
     },
     {
       "category": "Rebounds",
-      "player": "Steve Johnson",
-      "team": "Paris Saint-Germain",
+      "player": "Kurt Nimphius",
+      "team": "Brighton",
       "value": "10.3"
     },
     {
       "category": "Assists",
       "player": "Allen Leavell",
       "team": "Real Madrid",
-      "value": "11.8"
+      "value": "11.9"
     },
     {
       "category": "Steals",
